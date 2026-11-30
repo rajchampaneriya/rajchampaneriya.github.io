@@ -38,6 +38,7 @@ cd hugo-site && hugo --gc --minify
 - **Website**: [rajc.work](https://rajc.work/)
 - **GitHub**: [github.com/rajchampaneriya](https://github.com/rajchampaneriya)
 - **LinkedIn**: [linkedin.com/in/rajchampaneriya](https://linkedin.com/in/rajchampaneriya)
+- **YouTube**: [@build2understand](https://www.youtube.com/@build2understand)
 
 ## License
 
