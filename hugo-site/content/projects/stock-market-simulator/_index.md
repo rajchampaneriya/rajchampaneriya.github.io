@@ -5,7 +5,7 @@ draft: false
 slug: "stock-market-simulator"
 tags: ["architecture", "real-time", "event-driven", "redis-streams", "sse", "dotnet-10", "d3js"]
 categories: ["Architecture Work"]
-summary: "A real-time market data simulation system built for architects and leaders. Clean layered design, sub-100ms latency, and deliberate technology choices (Redis Streams, SSE, quantitative price models), documented for clarity and reuse."
+summary: "A real-time market data simulator built for architects and leaders. Clean layered design, latency under 100 milliseconds, deliberate choices: Redis Streams, SSE, quantitative price models, all documented for reuse."
 cover:
   image: "/images/project/stock-market-simulator/front-end-chart-full.png"
   alt: "Stock Market Simulator: live candlestick charts with real-time streaming data"
@@ -23,6 +23,7 @@ story:
   order: 3
   metric: "<100 ms"
   metricLabel: "latency, streaming live market data to the browser"
+audio: "/audio/stock-market-simulator.wav"
 ---
 
 <div class="content-callout">
