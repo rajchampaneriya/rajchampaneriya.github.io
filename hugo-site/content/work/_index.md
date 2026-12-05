@@ -1,7 +1,9 @@
 ---
 title: "Work"
 url: "/work/"
-summary: "Case studies, builds and writing by Raj Champaneriya, Forward Deployed Engineer, in one place. Filter by what you came for."
+summary: "Case studies, builds, and writing by Raj Champaneriya, Forward Deployed Engineer, in one place. Real enterprise engagements, working systems, and the reasoning behind them. Filter by what you came for."
+audio: "/audio/work.wav"
+audioTitle: "Work Hub"
 description: "Case studies, builds, points of view and deep dives by Raj Champaneriya, Forward Deployed Engineer: real enterprise engagements, working systems and the reasoning behind them."
 ---
 
