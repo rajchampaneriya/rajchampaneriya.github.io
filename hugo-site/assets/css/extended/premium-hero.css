@@ -115,7 +115,7 @@
             color-mix(in srgb, var(--color-surface) 40%, transparent) 34%,
             color-mix(in srgb, var(--color-surface) 10%, transparent) 50%,
             transparent 100%),
-        url(/images/home-page-banner%201.png);
+        url(/images/home-page-banner.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -136,7 +136,7 @@
             color-mix(in srgb, var(--color-surface) 40%, transparent) 34%,
             color-mix(in srgb, var(--color-surface) 10%, transparent) 50%,
             transparent 100%),
-        url(/images/home-page-banner%201.png);
+        url(/images/home-page-banner.webp);
 }
 
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
@@ -994,7 +994,7 @@ pre code.language-json {
         width: 100%;
         height: 100%;
         z-index: 0;
-        background-image: url(/images/home-page-banner%201.png);
+        background-image: url(/images/home-page-banner.webp);
         background-size: cover;
         background-position: 82% 50%;
         background-repeat: no-repeat;
@@ -1008,7 +1008,7 @@ pre code.language-json {
             linear-gradient(to right,
                 transparent 0%,
                 transparent 100%),
-            url(/images/home-page-banner%201.png);
+            url(/images/home-page-banner.webp);
         background-position: 82% 50%;
         filter: none;
         transform: none;
@@ -1202,7 +1202,7 @@ pre code.language-json {
     }
 
     .trust-badge {
-        font-size: var(--text-3xs, 0.625rem);
+        font-size: var(--text-2xs);
         padding: var(--space-2xs) var(--space-xs);
     }
 
@@ -1514,8 +1514,8 @@ pre code.language-json {
         inset: 0;
         z-index: 0;
 
-        background: url(/images/home-page-banner%201.png) 86% 35% / cover no-repeat !important;
-        background-image: url(/images/home-page-banner%201.png) !important;
+        background: url(/images/home-page-banner.webp) 86% 35% / cover no-repeat !important;
+        background-image: url(/images/home-page-banner.webp) !important;
         background-size: cover !important;
         background-position: 89% 35% !important;
         background-repeat: no-repeat !important;

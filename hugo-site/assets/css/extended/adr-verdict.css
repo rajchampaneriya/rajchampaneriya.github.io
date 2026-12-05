@@ -6,7 +6,7 @@
 .post-content .verdict {
   display: inline-block;
   padding: 0.1em 0.65em;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-size: var(--text-xs);
   font-weight: var(--fw-semibold);
   line-height: 1.6;
