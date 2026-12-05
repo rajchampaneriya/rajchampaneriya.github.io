@@ -198,6 +198,7 @@ const themeIcon = themeToggleBtn?.querySelector('.theme-icon');
 function setTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
+    document.dispatchEvent(new CustomEvent('themechange', { detail: { theme } }));
     // Sync browser chrome color so mobile browser UI matches the site theme
     try {
       const meta = document.querySelector('meta[name="theme-color"]');

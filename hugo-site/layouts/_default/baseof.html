@@ -51,25 +51,20 @@
     <link rel="preload" as="image" href="{{ "projects/idea-factory/Idea-Factory-Blueprint.jpeg" | relURL }}">
     {{ end }}
 
-    <!-- Critical above-the-fold CSS (inlined for LCP; avoids render-blocking) -->
-    {{ $critical := resources.Get "css/critical.css" | minify }}
-    <style>{{ $critical.Content | safeCSS }}</style>
     <!-- Self-hosted font-face (inline so relURL respects baseURL) -->
     <style>{{ partial "font-face-css.html" . | safeCSS }}</style>
 
-    <!-- Full CSS loaded async (non-render-blocking) — variables + main -->
+    <!-- Load complete styles before first paint to prevent critical/full CSS layout drift. -->
     {{ $vars := resources.Get "css/variables.css" }}
     {{ $main := resources.Get "css/main.css" }}
     {{ $style := slice $vars $main | resources.Concat "css/style.css" | minify | fingerprint }}
-    <link rel="preload" href="{{ $style.RelPermalink }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="{{ $style.RelPermalink }}"></noscript>
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 
-    <!-- Extended CSS (site-level overrides) — async -->
+    <!-- Extended CSS (site-level overrides) -->
     {{ $extended := (resources.Match "css/extended/*.css") }}
     {{ if $extended }}
     {{ $extendedCSS := $extended | resources.Concat "css/extended-all.css" | minify | fingerprint }}
-    <link rel="preload" href="{{ $extendedCSS.RelPermalink }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="{{ $extendedCSS.RelPermalink }}"></noscript>
+    <link rel="stylesheet" href="{{ $extendedCSS.RelPermalink }}">
     {{ end }}
     <!-- Scroll-reveal starts elements invisible and relies on app.js to show them; without JavaScript, show everything. -->
     <noscript><style>.scroll-reveal{opacity:1;transform:none}</style></noscript>
@@ -584,7 +579,7 @@
 
         // Lazy-load mermaid v11 only when needed
         if (!mermaidModule) {
-          const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs');
+          const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.esm.min.mjs');
           mermaidModule = mermaid;
         }
 
@@ -608,6 +603,7 @@
 
           try {
             const id = `mermaid-diagram-${Date.now()}-${index}`;
+            diagramDiv.dataset.mermaidSource = codeBlock.textContent;
             const { svg } = await mermaidModule.render(id, codeBlock.textContent);
             diagramDiv.innerHTML = svg;
             applySemanticClassOverrides(diagramDiv);
@@ -623,17 +619,14 @@
               prev = prev.previousElementSibling;
             }
 
-            // Store mermaid source for copy feature
-            diagramDiv.dataset.mermaidSource = codeBlock.textContent;
-
             fullscreenBtn.addEventListener('click', () => {
-              openFullscreen(svg, diagramTitle);
+              openFullscreen(diagramDiv.innerHTML, diagramTitle);
             });
 
             // Double-click on diagram also opens fullscreen
             diagramDiv.addEventListener('dblclick', (e) => {
               e.preventDefault();
-              openFullscreen(svg, diagramTitle);
+              openFullscreen(diagramDiv.innerHTML, diagramTitle);
             });
 
             wrapper.appendChild(fullscreenBtn);
@@ -654,6 +647,17 @@
         initScrollToTop();
       });
 
+      document.addEventListener('themechange', async () => {
+        const diagrams = [...document.querySelectorAll('.mermaid[data-mermaid-source]')];
+        if (!mermaidModule || !diagrams.length) return;
+        mermaidModule.initialize(getMermaidConfig());
+        for (const [index, diagram] of diagrams.entries()) {
+          const { svg } = await mermaidModule.render(`mermaid-theme-${Date.now()}-${index}`, diagram.dataset.mermaidSource);
+          diagram.innerHTML = svg;
+          applySemanticClassOverrides(diagram);
+        }
+      });
+
       // Hook into Swup page transitions (app.js exposes window.swup)
       function hookSwup(s) {
         s.hooks.on('page:view', () => { initMermaid(); initScrollToTop(); });
@@ -667,12 +671,6 @@
         setTimeout(() => clearInterval(waitId), 5000);
       }
 
-      // Mermaid diagrams bake theme colours into their SVG at render time, so
-      // pages with a diagram still need a reload to recolour. Everything else
-      // themes live via app.js setTheme(), so only diagram pages reload here.
-      document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        if (document.querySelector('.mermaid')) setTimeout(() => location.reload(), 100);
-      });
     </script>
 
     <!-- Search Overlay -->
@@ -701,12 +699,16 @@
                 </button>
             </div>
             <ul id="search-overlay-results" class="search-overlay-results"></ul>
-            <div id="search-overlay-empty" class="search-overlay-empty" style="display:none;">
+            <div id="search-overlay-empty" class="search-overlay-empty" role="status" aria-live="polite" style="display:none;">
                 No results found
             </div>
         </div>
     </div>
 
+    {{- $fuse := resources.Get "js/vendor/fuse.min.js" }}
+    {{ if $fuse }}<script src="{{ ($fuse | fingerprint).RelPermalink }}" defer></script>{{ end }}
+    {{- $purify := resources.Get "js/vendor/purify.min.js" }}
+    {{ if $purify }}<script src="{{ ($purify | fingerprint).RelPermalink }}" defer></script>{{ end }}
     {{- $searchJS := resources.Get "js/search-overlay.js" | minify | fingerprint }}
     <script src="{{ $searchJS.RelPermalink }}" defer></script>
 </body>

@@ -13,59 +13,43 @@
     let indexLoaded = false;
     let debounceTimer = null;
 
-    // ── CDN Loader ──
-    function loadScript(url, callback) {
-        const script = document.createElement('script');
-        script.src = url;
-        script.onload = callback;
-        script.onerror = function () { console.error('Failed to load: ' + url); };
-        document.head.appendChild(script);
-    }
-
-    function loadDependencies(callback) {
-        if (typeof Fuse !== 'undefined' && typeof DOMPurify !== 'undefined') {
-            callback();
-            return;
-        }
-        let loaded = 0;
-        const needed = (typeof Fuse === 'undefined' ? 1 : 0) + (typeof DOMPurify === 'undefined' ? 1 : 0);
-        function done() { loaded++; if (loaded >= needed) callback(); }
-        if (typeof Fuse === 'undefined') loadScript('https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js', done);
-        if (typeof DOMPurify === 'undefined') loadScript('https://cdn.jsdelivr.net/npm/dompurify@3.1.7/dist/purify.min.js', done);
-        if (needed === 0) callback();
-    }
-
     // ── Index Loader ──
     function loadIndex() {
         if (indexLoaded) return;
-        loadDependencies(function () {
-            const xhr = new XMLHttpRequest();
-            xhr.onreadystatechange = function () {
-                if (xhr.readyState === 4 && xhr.status === 200) {
-                    const data = JSON.parse(xhr.responseText);
-                    if (data) {
-                        fuse = new Fuse(data, {
-                            isCaseSensitive: false,
-                            includeMatches: true,
-                            minMatchCharLength: 3,
-                            threshold: 0.2,
-                            distance: 100,
-                            ignoreLocation: true,
-                            findAllMatches: true,
-                            keys: [
-                                { name: 'title', weight: 0.4 },
-                                { name: 'summary', weight: 0.3 },
-                                { name: 'content', weight: 0.2 },
-                                { name: 'permalink', weight: 0.1 }
-                            ]
-                        });
-                        indexLoaded = true;
-                    }
+        if (typeof Fuse === 'undefined' || typeof DOMPurify === 'undefined') {
+            emptyMsg.textContent = 'Search unavailable';
+            emptyMsg.style.display = 'block';
+            return;
+        }
+        const xhr = new XMLHttpRequest();
+        xhr.onreadystatechange = function () {
+            if (xhr.readyState === 4 && xhr.status === 200) {
+                const data = JSON.parse(xhr.responseText);
+                if (data) {
+                    fuse = new Fuse(data, {
+                        isCaseSensitive: false,
+                        includeMatches: true,
+                        minMatchCharLength: 3,
+                        threshold: 0.2,
+                        distance: 100,
+                        ignoreLocation: true,
+                        findAllMatches: true,
+                        keys: [
+                            { name: 'title', weight: 0.4 },
+                            { name: 'summary', weight: 0.3 },
+                            { name: 'content', weight: 0.2 },
+                            { name: 'permalink', weight: 0.1 }
+                        ]
+                    });
+                    indexLoaded = true;
                 }
-            };
-            xhr.open('GET', '/index.json');
-            xhr.send();
-        });
+            } else if (xhr.readyState === 4) {
+                emptyMsg.textContent = 'Search unavailable';
+                emptyMsg.style.display = 'block';
+            }
+        };
+        xhr.open('GET', '/index.json');
+        xhr.send();
     }
 
     // ── Exact Match Finder (case-insensitive) ──

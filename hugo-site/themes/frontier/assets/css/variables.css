@@ -20,7 +20,7 @@
   /* Light Mode (Default) - Executive Clarity */
   --color-brand: hsl(215, 65%, 38%);
   /* Deep Strategic Blue */
-  --color-brand-dim: hsl(215, 40%, 55%);
+  --color-brand-dim: hsl(215, 40%, 45%);
   /* Muted Blue */
   --color-brand-glow: hsla(215, 65%, 38%, 0.12);
 
@@ -38,9 +38,9 @@
 
   --color-text-main: hsl(220, 30%, 12%);
   /* Near Black */
-  --color-text-muted: hsl(220, 10%, 42%);
+  --color-text-muted: hsl(220, 10%, 40%);
   /* Slate */
-  --color-text-meta: hsl(220, 10%, 48%);
+  --color-text-meta: hsl(220, 10%, 42%);
   /* Dates, labels, pill text — tertiary hierarchy */
   --color-heading: var(--color-brand);
   /* Section and card titles — single accent */
@@ -425,7 +425,8 @@
     color-scheme: dark;
     --color-brand: hsl(215, 75%, 65%);
     /* Strategic Blue - lighter for dark bg contrast */
-    --color-brand-dim: hsl(215, 50%, 50%);
+    --color-brand-dim: hsl(215, 50%, 60%);
+    --color-on-brand: hsl(220, 25%, 8%);
     --color-brand-glow: hsla(215, 75%, 65%, 0.18);
 
     /* Dark mode: darker brand for hover/active */
@@ -524,7 +525,8 @@
 [data-theme="dark"] {
   color-scheme: dark;
   --color-brand: hsl(215, 75%, 65%);
-  --color-brand-dim: hsl(215, 50%, 50%);
+  --color-brand-dim: hsl(215, 50%, 60%);
+  --color-on-brand: hsl(220, 25%, 8%);
   --color-brand-glow: hsla(215, 75%, 65%, 0.18);
   --color-brand-dark: hsl(215, 75%, 55%);
   --color-surface-elevated: hsl(220, 20%, 14%);
@@ -612,7 +614,7 @@
 [data-theme="light"] {
   color-scheme: light;
   --color-brand: hsl(215, 65%, 38%);
-  --color-brand-dim: hsl(215, 40%, 55%);
+  --color-brand-dim: hsl(215, 40%, 45%);
   --color-brand-glow: hsla(215, 65%, 38%, 0.12);
   --color-brand-dark: hsl(215, 65%, 32%);
   --color-surface-elevated: hsl(220, 20%, 95%);
@@ -622,8 +624,8 @@
   --color-surface-glass: hsla(220, 20%, 99%, 0.88);
 
   --color-text-main: hsl(220, 30%, 12%);
-  --color-text-muted: hsl(220, 10%, 42%);
-  --color-text-meta: hsl(220, 10%, 52%);
+  --color-text-muted: hsl(220, 10%, 40%);
+  --color-text-meta: hsl(220, 10%, 42%);
   --color-border: hsla(220, 30%, 12%, 0.08);
 
   --color-callout-bg: hsla(220, 20%, 50%, 0.04);

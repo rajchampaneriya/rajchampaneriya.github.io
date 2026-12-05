@@ -36,44 +36,6 @@
   --rail-info-footer-text: rgb(95, 94, 90);
 }
 
-/* Dark theme — system preference */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --rail-info-title: hsl(220, 20%, 94%);
-    --rail-info-section-label: hsl(220, 20%, 94%);
-    --rail-info-marker-stroke: hsl(220, 12%, 65%);
-
-    --rail-info-stat-bg: hsla(20, 50%, 25%, 0.5);
-    --rail-info-stat-border: hsl(20, 55%, 55%);
-    --rail-info-stat-text: hsl(20, 45%, 75%);
-    --rail-info-stat-subtext: hsl(20, 50%, 65%);
-
-    --rail-info-amber-bg: hsla(40, 45%, 22%, 0.5);
-    --rail-info-amber-border: hsl(40, 50%, 55%);
-    --rail-info-amber-text: hsl(40, 45%, 78%);
-    --rail-info-amber-subtext: hsl(40, 50%, 65%);
-
-    --rail-info-teal-bg: hsla(165, 35%, 18%, 0.5);
-    --rail-info-teal-border: hsl(165, 45%, 45%);
-    --rail-info-teal-text: hsl(165, 40%, 75%);
-    --rail-info-teal-subtext: hsl(165, 45%, 55%);
-
-    --rail-info-purple-bg: hsla(245, 35%, 22%, 0.5);
-    --rail-info-purple-border: hsl(245, 45%, 55%);
-    --rail-info-purple-text: hsl(245, 40%, 78%);
-    --rail-info-purple-subtext: hsl(245, 45%, 65%);
-
-    --rail-info-blue-bg: hsla(210, 50%, 18%, 0.5);
-    --rail-info-blue-border: hsl(210, 60%, 50%);
-    --rail-info-blue-text: hsl(210, 55%, 78%);
-    --rail-info-blue-subtext: hsl(210, 60%, 60%);
-
-    --rail-info-footer-bg: hsla(220, 15%, 18%, 0.6);
-    --rail-info-footer-border: hsl(220, 12%, 50%);
-    --rail-info-footer-text: hsl(220, 12%, 65%);
-  }
-}
-
 /* Dark theme — explicit toggle */
 [data-theme="dark"] {
   --rail-info-title: hsl(220, 20%, 94%);
