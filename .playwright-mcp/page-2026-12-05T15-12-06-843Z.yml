@@ -1,0 +1,361 @@
+- generic [active] [ref=f33e1]:
+  - banner [ref=f33e2]:
+    - generic [ref=f33e3]:
+      - generic [ref=f33e4]:
+        - link "rajc.work" [ref=f33e5] [cursor=pointer]:
+          - /url: http://localhost:50944/
+          - generic [ref=f33e6]: rajc
+          - generic [aria-hidden] [ref=f33e7]: ·
+          - generic [ref=f33e8]: work
+        - navigation "Main" [ref=f33e9]:
+          - link "Home" [ref=f33e10] [cursor=pointer]:
+            - /url: http://localhost:50944/
+          - link "Work" [ref=f33e11] [cursor=pointer]:
+            - /url: http://localhost:50944/work/
+          - link "About" [ref=f33e12] [cursor=pointer]:
+            - /url: http://localhost:50944/about/
+          - button "Listen" [ref=f33e14] [cursor=pointer]
+          - link "Share on LinkedIn" [ref=f33e18] [cursor=pointer]:
+            - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fprojects%2Ftravel-and-transport%2F
+          - link "GitHub" [ref=f33e23] [cursor=pointer]:
+            - /url: https://github.com/rajchampaneriya
+          - 'link "YouTube: Build2Understand" [ref=f33e26] [cursor=pointer]':
+            - /url: https://youtube.com/@build2understand
+        - button "Switch to light theme" [ref=f33e30] [cursor=pointer]
+        - button "Search" [ref=f33e38] [cursor=pointer]
+      - navigation "Article contents" [ref=f33e42]:
+        - 'button "Current: Where this started. Tap to open table of contents." [ref=f33e44] [cursor=pointer]':
+          - generic [ref=f33e45]: Where this started
+  - main [ref=f33e48]:
+    - article [ref=f33e49]:
+      - generic [ref=f33e50]:
+        - generic [ref=f33e51]:
+          - time [ref=f33e52]: Mar 15, 2026
+          - generic [ref=f33e53]: •
+          - link "More industry notes" [ref=f33e54] [cursor=pointer]:
+            - /url: ../../work/?kind=industry
+            - text: Industry notes
+          - generic [ref=f33e55]: •
+          - button "Listen" [ref=f33e56] [cursor=pointer]
+          - generic [ref=f33e60]: •
+          - link "Share on LinkedIn" [ref=f33e61] [cursor=pointer]:
+            - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fprojects%2Ftravel-and-transport%2F
+            - text: Share
+        - 'heading "Australian Rail: A 22-Day Industry Deep Dive" [level=1] [ref=f33e62]'
+      - generic [ref=f33e63]:
+        - blockquote [ref=f33e65]:
+          - paragraph [ref=f33e66]:
+            - strong [ref=f33e67]: "What this is:"
+            - text: "Twenty-two days learning Australian rail from the ground up: the money, the machines, the safety culture and where it’s all heading. Each post stands on its own. Read together, they map an industry that moves 1.4 billion tonnes of freight and more than 800 million passengers a year, mostly without anyone noticing."
+        - heading "Where this started" [level=2] [ref=f33e68]
+        - paragraph [ref=f33e69]: Most of us only notice a railway when it lets us down. A delayed train. A “points failure” crackling over the platform speaker. A crowd of people staring at their phones. The rest of the time it just works, and we never stop to ask why.
+        - paragraph [ref=f33e70]: I wanted to ask why.
+        - paragraph [ref=f33e71]: Australia’s rail network runs farther than a trip from London to New York and back. Keeping it running is a $38.8 billion industry. Crews work through the night so the first morning train leaves on time and nobody gives it a second thought. A single derailment can cost more than a whole suburb of houses. And right now, the paper inspection sheet and the AI model that spots a failure before it happens are closer together than they have ever been.
+        - paragraph [ref=f33e72]: So I gave myself twenty-two days to learn this industry properly. I did it in public, wrote down the hard questions, and published whatever answers I could find.
+        - separator [ref=f33e73]
+        - heading "How the story unfolds" [level=2] [ref=f33e74]
+        - generic [ref=f33e75]:
+          - 'heading "Week 1: Finding my footing" [level=3] [ref=f33e76]'
+          - paragraph [ref=f33e77]: "Every story needs solid ground to stand on. The first seven posts cover the basics: what rail maintenance really is, where the money comes from and where it goes, what gets measured, and why Australia’s sheer distances make everything harder."
+          - 'heading "Week 2: Digging deeper" [level=3] [ref=f33e78]'
+          - paragraph [ref=f33e79]: With the ground in place, I started digging. Freight, safety, IBM’s part in the picture, digital twins, the people who do the work, and the supply chains nobody sees. Each post goes deep on one thread, then ties it back to what came before.
+          - 'heading "Week 3: Seeing the whole" [level=3] [ref=f33e80]'
+          - paragraph [ref=f33e81]: "This is where the threads pull together: data, sustainability, cyber risk, how other countries do it, the technology on the horizon, and finally a manifesto. It’s the point of view that twenty-two days of learning left me with."
+        - separator [ref=f33e82]
+        - heading "The posts" [level=2] [ref=f33e83]
+        - generic [ref=f33e84]:
+          - 'heading "Week 1: Finding my footing" [level=3] [ref=f33e85]'
+          - table [ref=f33e87]:
+            - rowgroup [ref=f33e88]:
+              - row [ref=f33e89]:
+                - columnheader "#" [ref=f33e90]
+                - columnheader "Date" [ref=f33e91]
+                - columnheader "Title" [ref=f33e92]
+                - columnheader "Why read it" [ref=f33e93]
+            - rowgroup [ref=f33e94]:
+              - row [ref=f33e95]:
+                - cell "1" [ref=f33e96]
+                - cell "Mar 15" [ref=f33e97]
+                - cell [ref=f33e98]:
+                  - link "The Invisible Army" [ref=f33e99] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-01-rail-maintenance-big-picture/
+                - cell "The best maintenance workers in Australian rail are people you’ll never hear about, and that’s exactly the point." [ref=f33e100]
+              - row [ref=f33e101]:
+                - cell "2" [ref=f33e102]
+                - cell "Mar 16" [ref=f33e103]
+                - cell [ref=f33e104]:
+                  - link "Follow the Money" [ref=f33e105] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-02-rail-industry-economics/
+                - cell "That freight train rumbling past at night? It’s the sound of a $38.8 billion business at work." [ref=f33e106]
+              - row [ref=f33e107]:
+                - cell "3" [ref=f33e108]
+                - cell "Mar 17" [ref=f33e109]
+                - cell [ref=f33e110]:
+                  - link "The Budget That Built a Continent" [ref=f33e111] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-03-budgetary-cycles/
+                - cell "Whether your morning train runs was partly decided in a budget cycle you’ve never heard of. Here’s how that cycle works." [ref=f33e112]
+              - row [ref=f33e113]:
+                - cell "4" [ref=f33e114]
+                - cell "Mar 18" [ref=f33e115]
+                - cell [ref=f33e116]:
+                  - link "What Gets Measured Gets Maintained" [ref=f33e117] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-04-rail-maintenance-kpis/
+                - cell "Remember counting wagons as a train rolled by? Whole networks are scored in a surprisingly similar way, with far more at stake." [ref=f33e118]
+              - row [ref=f33e119]:
+                - cell "5" [ref=f33e120]
+                - cell "Mar 19" [ref=f33e121]
+                - cell [ref=f33e122]:
+                  - link "Speaking Rail" [ref=f33e123] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-05-rail-industry-vocabulary/
+                - cell "You’ve heard “points failure” in a hundred delay announcements. Here’s what it actually means, along with the rest of rail’s own language." [ref=f33e124]
+              - row [ref=f33e125]:
+                - cell "6" [ref=f33e126]
+                - cell "Mar 20" [ref=f33e127]
+                - cell [ref=f33e128]:
+                  - link "The Bullet Train Mirage" [ref=f33e129] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-06-highspeed-rail-australia/
+                - cell "Australian high-speed rail has been “just around the corner” for 40 years. Why does the same promise keep coming back?" [ref=f33e130]
+              - row [ref=f33e131]:
+                - cell "7" [ref=f33e132]
+                - cell "Mar 23" [ref=f33e133]
+                - cell [ref=f33e134]:
+                  - link "Four Hundred Million Journeys" [ref=f33e135] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-07-passenger-rail-deep-dive/
+                - cell "Think back to your first train ride on your own. Now picture more than 800 million a year, and the engineering that keeps every one of them uneventful." [ref=f33e136]
+          - 'heading "Week 2: Digging deeper" [level=3] [ref=f33e137]'
+          - table [ref=f33e139]:
+            - rowgroup [ref=f33e140]:
+              - row [ref=f33e141]:
+                - columnheader "#" [ref=f33e142]
+                - columnheader "Date" [ref=f33e143]
+                - columnheader "Title" [ref=f33e144]
+                - columnheader "Why read it" [ref=f33e145]
+            - rowgroup [ref=f33e146]:
+              - row [ref=f33e147]:
+                - cell "8" [ref=f33e148]
+                - cell "Mar 24" [ref=f33e149]
+                - cell [ref=f33e150]:
+                  - link "The Heaviest Trains on Earth" [ref=f33e151] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-08-freight-rail-deep-dive/
+                - cell "Australia’s iron ore trains pull loads heavier than an aircraft carrier. Here’s what it takes to keep them moving." [ref=f33e152]
+              - row [ref=f33e153]:
+                - cell "9" [ref=f33e154]
+                - cell "Mar 25" [ref=f33e155]
+                - cell [ref=f33e156]:
+                  - link "The Safety Paradox" [ref=f33e157] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-09-rail-safety-regulatory/
+                - cell "Rail is one of the safest ways to travel. Behind that record sits a web of regulation that would surprise most executives." [ref=f33e158]
+              - row [ref=f33e159]:
+                - cell "10" [ref=f33e160]
+                - cell "Mar 26" [ref=f33e161]
+                - cell [ref=f33e162]:
+                  - link "The Machine That Sees the Future" [ref=f33e163] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-10-ibm-solutions-rail/
+                - cell "In rail, enterprise software is not really about efficiency. It is about knowing which asset will fail before it does." [ref=f33e164]
+              - row [ref=f33e165]:
+                - cell "11" [ref=f33e166]
+                - cell "Mar 27" [ref=f33e167]
+                - cell [ref=f33e168]:
+                  - link "The Digital Ghost of Every Rail Asset" [ref=f33e169] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-11-digital-twin-predictive/
+                - cell "“Digital twin” sounds like a buzzword. In rail maintenance, it may be the most practical technology nobody’s arguing about." [ref=f33e170]
+              - row [ref=f33e171]:
+                - cell "12" [ref=f33e172]
+                - cell "Mar 30" [ref=f33e173]
+                - cell [ref=f33e174]:
+                  - link "The Workforce That Time Forgot" [ref=f33e175] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-12-rail-workforce-skills/
+                - 'cell "Watch a signal technician at work and one question won’t leave you alone: a whole generation is about to retire, so has anyone written down what they know?" [ref=f33e176]'
+              - row [ref=f33e177]:
+                - cell "13" [ref=f33e178]
+                - cell "Mar 31" [ref=f33e179]
+                - cell [ref=f33e180]:
+                  - link "The Supply Chain You Never See" [ref=f33e181] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-13-supply-chain-procurement/
+                - cell "COVID didn’t break Australia’s rail supply chains. It showed how fragile they already were, and still are." [ref=f33e182]
+              - row [ref=f33e183]:
+                - cell "14" [ref=f33e184]
+                - cell "Apr 1" [ref=f33e185]
+                - cell [ref=f33e186]:
+                  - link "The Midpoint Reckoning" [ref=f33e187] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-14-week2-synthesis/
+                - cell "Halfway in, patterns started to appear that no single post could have shown. This is where I stopped to look at them." [ref=f33e188]
+          - 'heading "Week 3: Seeing the whole" [level=3] [ref=f33e189]'
+          - table [ref=f33e191]:
+            - rowgroup [ref=f33e192]:
+              - row [ref=f33e193]:
+                - columnheader "#" [ref=f33e194]
+                - columnheader "Date" [ref=f33e195]
+                - columnheader "Title" [ref=f33e196]
+                - columnheader "Why read it" [ref=f33e197]
+            - rowgroup [ref=f33e198]:
+              - row [ref=f33e199]:
+                - cell "15" [ref=f33e200]
+                - cell "Apr 2" [ref=f33e201]
+                - cell [ref=f33e202]:
+                  - link "The Data Goldmine Under the Tracks" [ref=f33e203] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-15-data-analytics-rail/
+                - cell "Australian rail is sitting on decades of maintenance records. It’s only just learning how to read them." [ref=f33e204]
+              - row [ref=f33e205]:
+                - cell "16" [ref=f33e206]
+                - cell "Apr 3" [ref=f33e207]
+                - cell [ref=f33e208]:
+                  - link "The Green Locomotive Paradox" [ref=f33e209] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-16-sustainability-decarbonization/
+                - cell "Picture a diesel engine belching smoke. Rail is already the greenest way to travel over land, yet it faces more pressure to decarbonise than any other mode." [ref=f33e210]
+              - row [ref=f33e211]:
+                - cell "17" [ref=f33e212]
+                - cell "Apr 4" [ref=f33e213]
+                - cell [ref=f33e214]:
+                  - link "The Hack That Stops a Nation" [ref=f33e215] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-17-cybersecurity-rail/
+                - cell "The scariest cyber risk in rail is not the office network. It is the operational technology that runs the signals." [ref=f33e216]
+              - row [ref=f33e217]:
+                - cell "18" [ref=f33e218]
+                - cell "Apr 5" [ref=f33e219]
+                - cell [ref=f33e220]:
+                  - link "A Tale of Four Railways" [ref=f33e221] [cursor=pointer]:
+                    - /url: ../../blog/2026/03/travel_n_transport/day-18-international-rail-comparisons/
+                - cell "We’ve all seen the Shinkansen in photos. But what does Japan do differently from Australia when it comes to maintenance?" [ref=f33e222]
+              - row [ref=f33e223]:
+                - cell "19" [ref=f33e224]
+                - cell "Apr 6" [ref=f33e225]
+                - cell [ref=f33e226]:
+                  - link "The Railway That Drives Itself" [ref=f33e227] [cursor=pointer]:
+                    - /url: ../../projects/travel-and-transport/day-19-emerging-trends-innovation/
+                - cell "The world’s largest autonomous heavy-haul railway has been running in the Pilbara since 2018. Most people missed it." [ref=f33e228]
+              - row [ref=f33e229]:
+                - cell "20" [ref=f33e230]
+                - cell "Apr 7" [ref=f33e231]
+                - cell [ref=f33e232]:
+                  - link "When IBM Met the Iron Road" [ref=f33e233] [cursor=pointer]:
+                    - /url: ../../projects/travel-and-transport/day-20-ibm-global-rail/
+                - 'cell "IBM is known for enterprise tech, but its deepest rail know-how lies somewhere else: the physics of how track wears out." [ref=f33e234]'
+              - row [ref=f33e235]:
+                - cell "21" [ref=f33e236]
+                - cell "Apr 8" [ref=f33e237]
+                - cell [ref=f33e238]:
+                  - link "The Voices Shaping Australia’s Rail Future" [ref=f33e239] [cursor=pointer]:
+                    - /url: ../../projects/travel-and-transport/day-21-industry-leaders-social-proof/
+                - cell "It begins with a grandmother who worked on the railways and ends with the leaders steering a $38.8 billion industry through its biggest change in a century." [ref=f33e240]
+              - row [ref=f33e241]:
+                - cell "22" [ref=f33e242]
+                - cell "Apr 9" [ref=f33e243]
+                - cell [ref=f33e244]:
+                  - link "The Manifesto" [ref=f33e245] [cursor=pointer]:
+                    - /url: ../../projects/travel-and-transport/day-22-campaign-synthesis/
+                - cell "Twenty-two days ago, Australian rail was a stranger to me. Now it’s a conviction. This is what I believe, and what I’d put my name to." [ref=f33e246]
+        - separator [ref=f33e247]
+        - heading "Where to start" [level=2] [ref=f33e248]
+        - generic [ref=f33e249]:
+          - paragraph [ref=f33e250]:
+            - strong [ref=f33e251]: Short on time?
+            - text: Read Day 1 for the lay of the land, Day 14 for the halfway look back, and Day 22 for where it all landed. Three posts give you the whole arc.
+          - paragraph [ref=f33e252]:
+            - strong [ref=f33e253]: Curious about the business?
+            - text: "Days 2, 3, 4 and 10 follow the money: economics, budgets, KPIs, and the enterprise technology that ties them together."
+          - paragraph [ref=f33e254]:
+            - strong [ref=f33e255]: Drawn to the technology?
+            - text: Days 11, 15, 17 and 19 cover digital twins, data analytics, cybersecurity and trains that run themselves.
+          - paragraph [ref=f33e256]:
+            - strong [ref=f33e257]: Here for the people?
+            - text: Days 7, 12 and 21 are about the passengers, the workforce, and the leaders shaping what comes next.
+        - separator [ref=f33e258]
+        - heading "How I wrote it" [level=2] [ref=f33e259]
+        - generic [ref=f33e260]:
+          - paragraph [ref=f33e261]:
+            - text: Every post follows the same shape, borrowed from
+            - strong [ref=f33e262]: Cornell Notes
+            - text: ": eight questions worked through in full, then a short summary, a few review questions, the key vocabulary, and one bigger economic signal worth watching. As the weeks go on, the thinking climbs"
+            - strong [ref=f33e263]: Bloom’s Taxonomy
+            - text: . Week 1 is about understanding. Week 2 is about weighing things up. Week 3 is about building a point of view of my own.
+          - paragraph [ref=f33e264]: "Four voices shaped how I wrote:"
+          - table [ref=f33e266]:
+            - rowgroup [ref=f33e267]:
+              - row [ref=f33e268]:
+                - columnheader "Influence" [ref=f33e269]
+                - columnheader "What I borrowed" [ref=f33e270]
+            - rowgroup [ref=f33e271]:
+              - row [ref=f33e272]:
+                - cell [ref=f33e273]:
+                  - strong [ref=f33e274]: Earl Nightingale
+                - 'cell "Clarity: boiling a complex idea down to what really matters" [ref=f33e275]'
+              - row [ref=f33e276]:
+                - cell [ref=f33e277]:
+                  - strong [ref=f33e278]: Peter Lynch
+                - 'cell "The close-up view: what makes each part of rail tick" [ref=f33e279]'
+              - row [ref=f33e280]:
+                - cell [ref=f33e281]:
+                  - strong [ref=f33e282]: Stan Druckenmiller
+                - 'cell "The wide view: policy, investment and the forces moving a whole industry" [ref=f33e283]'
+              - row [ref=f33e284]:
+                - cell [ref=f33e285]:
+                  - strong [ref=f33e286]: Lorin W. Anderson
+                - 'cell "Depth: pushing past recall into judging and creating (Bloom’s Levels 5-6)" [ref=f33e287]'
+        - separator [ref=f33e288]
+        - heading "Acknowledgments and disclaimer" [level=2] [ref=f33e289]
+        - blockquote [ref=f33e291]:
+          - paragraph [ref=f33e292]: The way this series thinks and talks owes a lot to the published works, interviews and public writing of Earl Nightingale, Peter Lynch, Stan Druckenmiller and Lorin W. Anderson. Their ideas on clarity, the close-up view, the wide view and depth of thinking have shaped how I approach industry research. I mention them here with gratitude, not affiliation.
+          - paragraph [ref=f33e293]: All opinions, interpretations and conclusions in this series are my own. None of the people named here has endorsed, reviewed or contributed to this content. Any mistakes in applying their ideas are mine alone.
+          - paragraph [ref=f33e294]: The views expressed do not represent IBM, any client, or any organisation referenced in this series.
+        - separator [ref=f33e295]
+        - paragraph [ref=f33e297]:
+          - emphasis [ref=f33e298]: Campaign runs March 16 to April 18, 2026. New posts publish weekday mornings at 7:30 AM AEST.
+      - generic [ref=f33e299]:
+        - generic [ref=f33e300]:
+          - link "#rail" [ref=f33e301] [cursor=pointer]:
+            - /url: ../../work/?tag=rail
+          - link "#travel-and-transport" [ref=f33e302] [cursor=pointer]:
+            - /url: ../../work/?tag=travel-and-transport
+          - link "#industry-campaign" [ref=f33e303] [cursor=pointer]:
+            - /url: ../../work/?tag=industry-campaign
+          - link "#australian-rail" [ref=f33e304] [cursor=pointer]:
+            - /url: ../../work/?tag=australian-rail
+          - link "#asset-management" [ref=f33e305] [cursor=pointer]:
+            - /url: ../../work/?tag=asset-management
+          - link "#IBM" [ref=f33e306] [cursor=pointer]:
+            - /url: ../../work/?tag=ibm
+        - navigation "Keep reading" [ref=f33e307]:
+          - heading "Keep reading" [level=2] [ref=f33e308]
+          - list [ref=f33e309]:
+            - listitem [ref=f33e310]:
+              - generic [ref=f33e311]: Start with part 1
+              - 'link "The Invisible Army: Understanding Australian Rail Maintenance" [ref=f33e312] [cursor=pointer]':
+                - /url: ../../blog/2026/03/travel_n_transport/day-01-rail-maintenance-big-picture/
+            - listitem [ref=f33e313]:
+              - generic [ref=f33e314]: Point of view
+              - link "The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f33e315] [cursor=pointer]:
+                - /url: ../../blog/2026/09/agentic-build-deterministic-run/
+            - listitem [ref=f33e316]:
+              - generic [ref=f33e317]: Case study
+              - 'link "The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f33e318] [cursor=pointer]':
+                - /url: ../../blog/2026/09/singleton-consumer-care-case-study/
+          - link "Browse all work →" [ref=f33e319] [cursor=pointer]:
+            - /url: ../../work/
+  - contentinfo [ref=f33e320]:
+    - generic [ref=f33e321]:
+      - generic [ref=f33e322]:
+        - link "GitHub" [ref=f33e323] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - link "LinkedIn" [ref=f33e327] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f33e331] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - generic [ref=f33e334]: YouTube
+      - link "Email" [ref=f33e336] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+      - generic [ref=f33e341]: Designed for clarity · Maintained with care
+      - generic [ref=f33e342]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Australian Rail Industry
+        - generic: 0:13 / 0:13
+      - generic:
+        - button "Rewind 15 seconds"
+        - button "Play or Pause"
+        - button "Forward 15 seconds"
+        - button "Change playback speed": 1×
+        - button "Close player"
+    - slider "Audio seek bar"
+  - button "Scroll to Top"

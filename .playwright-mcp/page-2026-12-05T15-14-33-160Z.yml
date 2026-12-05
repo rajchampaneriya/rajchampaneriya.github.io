@@ -1,0 +1,267 @@
+- generic [active] [ref=f38e1]:
+  - banner [ref=f38e2]:
+    - generic [ref=f38e4]:
+      - link "rajc.work" [ref=f38e5] [cursor=pointer]:
+        - /url: http://localhost:50944/
+        - generic [ref=f38e6]: rajc
+        - generic [aria-hidden] [ref=f38e7]: ·
+        - generic [ref=f38e8]: work
+      - navigation "Main" [ref=f38e9]:
+        - link "Home" [ref=f38e10] [cursor=pointer]:
+          - /url: http://localhost:50944/
+        - link "Work" [ref=f38e11] [cursor=pointer]:
+          - /url: http://localhost:50944/work/
+        - link "About" [ref=f38e12] [cursor=pointer]:
+          - /url: http://localhost:50944/about/
+        - button "Listen" [ref=f38e14] [cursor=pointer]
+        - link "Share on LinkedIn" [ref=f38e18] [cursor=pointer]:
+          - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2F
+        - link "GitHub" [ref=f38e23] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f38e26] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+      - button "Switch to light theme" [ref=f38e30] [cursor=pointer]
+      - button "Search" [ref=f38e38] [cursor=pointer]
+  - main [ref=f38e42]:
+    - generic [ref=f38e43]:
+      - generic [ref=f38e46]:
+        - link [ref=f38e47] [cursor=pointer]:
+          - /url: ./about/
+          - img "Raj Champaneriya — Forward Deployed Engineer" [ref=f38e49]
+        - generic [ref=f38e50]:
+          - heading "Raj Champaneriya" [level=1] [ref=f38e51]
+          - paragraph [ref=f38e52]: Forward Deployed Engineer
+          - paragraph [ref=f38e53]: Embedded with enterprise teams, from ambiguous brief to production
+      - generic [ref=f38e54]:
+        - generic [ref=f38e55]: Experience across
+        - generic [ref=f38e56]:
+          - generic [ref=f38e57]: Healthcare
+          - generic [ref=f38e60]: Property Insurance
+          - generic [ref=f38e63]: Media & Entertainment
+          - generic [ref=f38e67]: Logistics
+          - generic [ref=f38e73]: Fortune 500
+      - generic [ref=f38e77]:
+        - generic [ref=f38e78]:
+          - generic [ref=f38e79]: 99.95%
+          - generic [ref=f38e80]: Uptime SLA
+        - generic [ref=f38e81]:
+          - generic [ref=f38e82]: $8M+
+          - generic [ref=f38e83]: Modernization
+        - generic [ref=f38e84]:
+          - generic [ref=f38e85]: 40%
+          - generic [ref=f38e86]: Cost Reduction
+        - generic [ref=f38e87]:
+          - generic [ref=f38e88]: 10K+
+          - generic [ref=f38e89]: AI Queries / Month
+      - region "How does an ambiguous, high-stakes brief become a result you can measure?" [ref=f38e90]:
+        - generic [ref=f38e94]:
+          - generic [ref=f38e95]:
+            - paragraph [ref=f38e96]: The CARE Architecture Method
+            - heading [level=2] [ref=f38e97]:
+              - text: How does an ambiguous, high-stakes brief become
+              - strong [ref=f38e98]: a result you can measure
+              - text: "?"
+            - paragraph [ref=f38e99]: Four moves, in the same order on every engagement. Scroll to see each one, then the method at work in the field.
+            - link "Skip to the latest work ↓" [ref=f38e100] [cursor=pointer]:
+              - /url: "#latest-work"
+          - article [ref=f38e101]:
+            - heading "Clarity" [level=3] [ref=f38e102]:
+              - generic [aria-hidden] [ref=f38e103]: C
+              - text: Clarity
+            - paragraph [ref=f38e104]: Decompose ambiguity into actionable decisions
+            - paragraph [ref=f38e105]: Start with questions, not diagrams. Where is the operational risk, where are the seams, and what would count as success?
+          - article [ref=f38e106]:
+            - heading "Alignment" [level=3] [ref=f38e107]:
+              - generic [aria-hidden] [ref=f38e108]: A
+              - text: Alignment
+            - paragraph [ref=f38e109]: Map technical direction to business outcomes
+            - paragraph [ref=f38e110]: Put the cost of every option on the table, so product, engineering, platform and delivery leaders back the same path.
+          - article [ref=f38e111]:
+            - heading "Reality" [level=3] [ref=f38e112]:
+              - generic [aria-hidden] [ref=f38e113]: R
+              - text: Reality
+            - paragraph [ref=f38e114]: Validate through prototypes & decision frameworks
+            - paragraph [ref=f38e115]: Treat every assumption as a claim to test. Working software and evidence decide what scales, not opinion.
+          - article [ref=f38e116]:
+            - heading "Execution" [level=3] [ref=f38e117]:
+              - generic [aria-hidden] [ref=f38e118]: E
+              - text: Execution
+            - paragraph [ref=f38e119]: Deliver with zero critical defects
+            - paragraph [ref=f38e120]: Ship in small, reversible slices, instrument each one, and expand only when the evidence supports the next step.
+          - article [ref=f38e121]:
+            - paragraph [ref=f38e122]: CARE in the field · Case study
+            - heading [level=3] [ref=f38e123]:
+              - link "The platform that couldn't stop" [ref=f38e124] [cursor=pointer]:
+                - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+            - list [ref=f38e125]:
+              - listitem [ref=f38e126]:
+                - generic [aria-hidden] [ref=f38e127]: C
+                - generic [ref=f38e128]:
+                  - generic [ref=f38e129]: "Clarity:"
+                  - text: Reframed modernization around operational continuity, service seams and measurable outcomes.
+              - listitem [ref=f38e130]:
+                - generic [aria-hidden] [ref=f38e131]: A
+                - generic [ref=f38e132]:
+                  - generic [ref=f38e133]: "Alignment:"
+                  - text: Made the big-bang versus phased trade-off explicit, with shared ownership of migration risk.
+              - listitem [ref=f38e134]:
+                - generic [aria-hidden] [ref=f38e135]: R
+                - generic [ref=f38e136]:
+                  - generic [ref=f38e137]: "Reality:"
+                  - text: Validated the migration path with incremental delivery, automation, telemetry and performance evidence.
+              - listitem [ref=f38e138]:
+                - generic [aria-hidden] [ref=f38e139]: E
+                - generic [ref=f38e140]:
+                  - generic [ref=f38e141]: "Execution:"
+                  - text: Delivered the cloud-native platform with a controlled, zero-downtime cutover.
+            - 'link "Read the case study: Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f38e142] [cursor=pointer]':
+              - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+              - text: Read the case study →
+          - article [ref=f38e143]:
+            - paragraph [ref=f38e144]: CARE in the field · Case study
+            - heading [level=3] [ref=f38e145]:
+              - link "The night redundancy broke correctness" [ref=f38e146] [cursor=pointer]:
+                - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+            - list [ref=f38e147]:
+              - listitem [ref=f38e148]:
+                - generic [aria-hidden] [ref=f38e149]: C
+                - generic [ref=f38e150]:
+                  - generic [ref=f38e151]: "Clarity:"
+                  - text: Turned "duplicates are bad" into "redundancy and singleton processing need explicit coordination."
+              - listitem [ref=f38e152]:
+                - generic [aria-hidden] [ref=f38e153]: A
+                - generic [ref=f38e154]:
+                  - generic [ref=f38e155]: "Alignment:"
+                  - text: Killed the tempting single-instance shortcut before it wasted anyone's time.
+              - listitem [ref=f38e156]:
+                - generic [aria-hidden] [ref=f38e157]: R
+                - generic [ref=f38e158]:
+                  - generic [ref=f38e159]: "Reality:"
+                  - text: Put three options through constraint-based trade-offs instead of preference-based debate.
+              - listitem [ref=f38e160]:
+                - generic [aria-hidden] [ref=f38e161]: E
+                - generic [ref=f38e162]:
+                  - generic [ref=f38e163]: "Execution:"
+                  - text: Contained the damage first, shipped the smallest correct change, and proved failover by causing it.
+            - 'link "Read the case study: The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f38e164] [cursor=pointer]':
+              - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+              - text: Read the case study →
+          - article [ref=f38e165]:
+            - paragraph [ref=f38e166]: CARE in the field · Build
+            - heading [level=3] [ref=f38e167]:
+              - link "Stock Market Simulator" [ref=f38e168] [cursor=pointer]:
+                - /url: ./projects/stock-market-simulator/
+            - paragraph [ref=f38e169]: "A real-time market data simulator built for architects and leaders. Clean layered design, latency under 100 milliseconds, deliberate choices: Redis Streams, SSE, quantitative price models, …"
+            - 'link "Open the build: Stock Market Simulator" [ref=f38e170] [cursor=pointer]':
+              - /url: ./projects/stock-market-simulator/
+              - text: Open the build →
+          - article [ref=f38e171]:
+            - paragraph [ref=f38e172]: CARE in the field · Build
+            - heading [level=3] [ref=f38e173]:
+              - link "The Idea Factory Blueprint" [ref=f38e174] [cursor=pointer]:
+                - /url: ./projects/idea-factory/
+            - paragraph [ref=f38e175]: How do you turn stray ideas into a decision pipeline? The Idea Factory layers method, governance, and value math into one loop. Here is the blueprint, and where the code lives.
+            - 'link "Open the build: The Idea Factory Blueprint: Method, Governance, Value, and Where to Find the Code" [ref=f38e176] [cursor=pointer]':
+              - /url: ./projects/idea-factory/
+              - text: Open the build →
+          - generic [ref=f38e177]:
+            - paragraph [ref=f38e178]: "That is CARE: a repeatable path from an unclear brief to a measured result."
+            - generic [ref=f38e179]:
+              - link "See the case studies" [ref=f38e180] [cursor=pointer]:
+                - /url: ./work/?kind=case-study
+              - link "Browse all work" [ref=f38e181] [cursor=pointer]:
+                - /url: ./work/
+      - generic [ref=f38e182]:
+        - heading "Latest work" [level=2] [ref=f38e183]
+        - generic [ref=f38e184]:
+          - article [ref=f38e185]:
+            - generic [ref=f38e186]:
+              - generic [ref=f38e187]:
+                - generic [ref=f38e188]: Point of view
+                - time [ref=f38e189]: Sep 27, 2026
+              - heading [level=3] [ref=f38e190]:
+                - link "The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f38e191] [cursor=pointer]:
+                  - /url: ./blog/2026/09/agentic-build-deterministic-run/
+              - paragraph [ref=f38e192]: I needed a system that runs at 5:30 every morning with nobody watching. The fashionable answer was an autonomous agent. I built a scripted pipeline …
+              - 'link "Read the argument: The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f38e194] [cursor=pointer]':
+                - /url: ./blog/2026/09/agentic-build-deterministic-run/
+                - text: Read the argument →
+          - article [ref=f38e195]:
+            - generic [ref=f38e196]:
+              - generic [ref=f38e197]:
+                - generic [ref=f38e198]: Case study
+                - time [ref=f38e199]: Sep 6, 2026
+              - heading [level=3] [ref=f38e200]:
+                - 'link "The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f38e201] [cursor=pointer]':
+                  - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+              - paragraph [ref=f38e202]: A zone-redundant deployment silently doubled every message an integration platform processed. An anonymized walkthrough of how the CARE Architecture …
+              - 'link "Read the case study: The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f38e204] [cursor=pointer]':
+                - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+                - text: Read the case study →
+          - article [ref=f38e205]:
+            - generic [ref=f38e206]:
+              - generic [ref=f38e207]:
+                - generic [ref=f38e208]: Case study
+                - time [ref=f38e209]: Sep 6, 2026
+              - heading [level=3] [ref=f38e210]:
+                - 'link "Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f38e211] [cursor=pointer]':
+                  - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+              - paragraph [ref=f38e212]: A healthcare platform with zero tolerance for downtime, still serving production. Here is how the CARE method, that is Clarity, Alignment, Reality, …
+              - 'link "Read the case study: Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f38e214] [cursor=pointer]':
+                - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+                - text: Read the case study →
+          - article [ref=f38e215]:
+            - generic [ref=f38e216]:
+              - generic [ref=f38e217]:
+                - generic [ref=f38e218]: Deep dive
+                - time [ref=f38e219]: Jun 7, 2026
+              - heading [level=3] [ref=f38e220]:
+                - link "Graph Was a Side Character. Now It's the Brain of the Entire AI Operation." [ref=f38e221] [cursor=pointer]:
+                  - /url: ./blog/2026/06/graph-data-structures-genai-backbone/
+              - paragraph [ref=f38e222]: Graph used to be a side character in the tech stack. Now it runs the brain of the entire AI operation. Here is how five graph powered patterns make …
+              - 'link "Read the deep dive: Graph Was a Side Character. Now It''s the Brain of the Entire AI Operation." [ref=f38e224] [cursor=pointer]':
+                - /url: ./blog/2026/06/graph-data-structures-genai-backbone/
+                - text: Read the deep dive →
+          - article [ref=f38e225]:
+            - generic [ref=f38e226]:
+              - generic [ref=f38e227]:
+                - generic [ref=f38e228]: Industry notes
+                - time [ref=f38e229]: Mar 15, 2026
+              - heading [level=3] [ref=f38e230]:
+                - 'link "Australian Rail: A 22-Day Industry Deep Dive" [ref=f38e231] [cursor=pointer]':
+                  - /url: ./projects/travel-and-transport/
+              - paragraph [ref=f38e232]: "Twenty-two days learning Australian rail from the ground up: the money, the machines, the safety culture, and where it is heading. Each post stands …"
+              - group [ref=f38e233]:
+                - generic "18 articles in this series" [ref=f38e234] [cursor=pointer]
+              - 'link "Read the notes: Australian Rail: A 22-Day Industry Deep Dive" [ref=f38e236] [cursor=pointer]':
+                - /url: ./projects/travel-and-transport/
+                - text: Read the notes →
+        - link "Browse all work →" [ref=f38e238] [cursor=pointer]:
+          - /url: http://localhost:50944/work/
+  - contentinfo [ref=f38e239]:
+    - generic [ref=f38e240]:
+      - generic [ref=f38e241]:
+        - link "GitHub" [ref=f38e242] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - link "LinkedIn" [ref=f38e246] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f38e250] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - generic [ref=f38e253]: YouTube
+      - link "Email" [ref=f38e255] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+      - generic [ref=f38e260]: Designed for clarity · Maintained with care
+      - generic [ref=f38e261]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Australian Rail Industry
+        - generic: 0:13 / 0:13
+      - generic:
+        - button "Rewind 15 seconds"
+        - button "Play or Pause"
+        - button "Forward 15 seconds"
+        - button "Change playback speed": 1×
+        - button "Close player"
+    - slider "Audio seek bar"
+  - button "Scroll to Top"

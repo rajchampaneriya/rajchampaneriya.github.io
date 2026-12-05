@@ -1,0 +1,233 @@
+- generic [active] [ref=f27e1]:
+  - banner [ref=f27e2]:
+    - generic [ref=f27e4]:
+      - link "rajc.work" [ref=f27e5] [cursor=pointer]:
+        - /url: http://localhost:50944/
+        - generic [ref=f27e6]: rajc
+        - generic [aria-hidden] [ref=f27e7]: ·
+        - generic [ref=f27e8]: work
+      - button "Switch to light theme" [ref=f27e9] [cursor=pointer]
+      - button "Search" [ref=f27e17] [cursor=pointer]
+  - main [ref=f27e21]:
+    - generic [ref=f27e22]:
+      - generic [ref=f27e26]:
+        - heading "Raj Champaneriya" [level=1] [ref=f27e27]
+        - paragraph [ref=f27e28]: Forward Deployed Engineer
+      - generic [ref=f27e29]:
+        - generic [ref=f27e30]: Experience across
+        - generic [ref=f27e31]:
+          - generic [ref=f27e32]: Healthcare
+          - generic [ref=f27e35]: Property Insurance
+          - generic [ref=f27e38]: Media & Entertainment
+          - generic [ref=f27e42]: Logistics
+          - generic [ref=f27e48]: Fortune 500
+      - generic [ref=f27e52]:
+        - generic [ref=f27e53]:
+          - generic [ref=f27e54]: 99.95%
+          - generic [ref=f27e55]: Uptime SLA
+        - generic [ref=f27e56]:
+          - generic [ref=f27e57]: $8M+
+          - generic [ref=f27e58]: Modernization
+        - generic [ref=f27e59]:
+          - generic [ref=f27e60]: 40%
+          - generic [ref=f27e61]: Cost Reduction
+        - generic [ref=f27e62]:
+          - generic [ref=f27e63]: 10K+
+          - generic [ref=f27e64]: AI Queries / Month
+      - region "How does an ambiguous, high-stakes brief become a result you can measure?" [ref=f27e65]:
+        - generic [ref=f27e69]:
+          - generic [ref=f27e70]:
+            - paragraph [ref=f27e71]: The CARE Architecture Method
+            - heading [level=2] [ref=f27e72]:
+              - text: How does an ambiguous, high-stakes brief become
+              - strong [ref=f27e73]: a result you can measure
+              - text: "?"
+            - paragraph [ref=f27e74]: Four moves, in the same order on every engagement. Scroll to see each one, then the method at work in the field.
+            - link "Skip to the latest work ↓" [ref=f27e75] [cursor=pointer]:
+              - /url: "#latest-work"
+          - article [ref=f27e76]:
+            - heading "Clarity" [level=3] [ref=f27e77]:
+              - generic [aria-hidden] [ref=f27e78]: C
+              - text: Clarity
+            - paragraph [ref=f27e79]: Decompose ambiguity into actionable decisions
+            - paragraph [ref=f27e80]: Start with questions, not diagrams. Where is the operational risk, where are the seams, and what would count as success?
+          - article [ref=f27e81]:
+            - heading "Alignment" [level=3] [ref=f27e82]:
+              - generic [aria-hidden] [ref=f27e83]: A
+              - text: Alignment
+            - paragraph [ref=f27e84]: Map technical direction to business outcomes
+            - paragraph [ref=f27e85]: Put the cost of every option on the table, so product, engineering, platform and delivery leaders back the same path.
+          - article [ref=f27e86]:
+            - heading "Reality" [level=3] [ref=f27e87]:
+              - generic [aria-hidden] [ref=f27e88]: R
+              - text: Reality
+            - paragraph [ref=f27e89]: Validate through prototypes & decision frameworks
+            - paragraph [ref=f27e90]: Treat every assumption as a claim to test. Working software and evidence decide what scales, not opinion.
+          - article [ref=f27e91]:
+            - heading "Execution" [level=3] [ref=f27e92]:
+              - generic [aria-hidden] [ref=f27e93]: E
+              - text: Execution
+            - paragraph [ref=f27e94]: Deliver with zero critical defects
+            - paragraph [ref=f27e95]: Ship in small, reversible slices, instrument each one, and expand only when the evidence supports the next step.
+          - article [ref=f27e96]:
+            - paragraph [ref=f27e97]: CARE in the field · Case study
+            - heading [level=3] [ref=f27e98]:
+              - link "The platform that couldn't stop" [ref=f27e99] [cursor=pointer]:
+                - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+            - list [ref=f27e100]:
+              - listitem [ref=f27e101]:
+                - generic [aria-hidden] [ref=f27e102]: C
+                - generic [ref=f27e103]:
+                  - generic [ref=f27e104]: "Clarity:"
+                  - text: Reframed modernization around operational continuity, service seams and measurable outcomes.
+              - listitem [ref=f27e105]:
+                - generic [aria-hidden] [ref=f27e106]: A
+                - generic [ref=f27e107]:
+                  - generic [ref=f27e108]: "Alignment:"
+                  - text: Made the big-bang versus phased trade-off explicit, with shared ownership of migration risk.
+              - listitem [ref=f27e109]:
+                - generic [aria-hidden] [ref=f27e110]: R
+                - generic [ref=f27e111]:
+                  - generic [ref=f27e112]: "Reality:"
+                  - text: Validated the migration path with incremental delivery, automation, telemetry and performance evidence.
+              - listitem [ref=f27e113]:
+                - generic [aria-hidden] [ref=f27e114]: E
+                - generic [ref=f27e115]:
+                  - generic [ref=f27e116]: "Execution:"
+                  - text: Delivered the cloud-native platform with a controlled, zero-downtime cutover.
+            - 'link "Read the case study: Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f27e117] [cursor=pointer]':
+              - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+              - text: Read the case study →
+          - article [ref=f27e118]:
+            - paragraph [ref=f27e119]: CARE in the field · Case study
+            - heading [level=3] [ref=f27e120]:
+              - link "The night redundancy broke correctness" [ref=f27e121] [cursor=pointer]:
+                - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+            - list [ref=f27e122]:
+              - listitem [ref=f27e123]:
+                - generic [aria-hidden] [ref=f27e124]: C
+                - generic [ref=f27e125]:
+                  - generic [ref=f27e126]: "Clarity:"
+                  - text: Turned "duplicates are bad" into "redundancy and singleton processing need explicit coordination."
+              - listitem [ref=f27e127]:
+                - generic [aria-hidden] [ref=f27e128]: A
+                - generic [ref=f27e129]:
+                  - generic [ref=f27e130]: "Alignment:"
+                  - text: Killed the tempting single-instance shortcut before it wasted anyone's time.
+              - listitem [ref=f27e131]:
+                - generic [aria-hidden] [ref=f27e132]: R
+                - generic [ref=f27e133]:
+                  - generic [ref=f27e134]: "Reality:"
+                  - text: Put three options through constraint-based trade-offs instead of preference-based debate.
+              - listitem [ref=f27e135]:
+                - generic [aria-hidden] [ref=f27e136]: E
+                - generic [ref=f27e137]:
+                  - generic [ref=f27e138]: "Execution:"
+                  - text: Contained the damage first, shipped the smallest correct change, and proved failover by causing it.
+            - 'link "Read the case study: The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f27e139] [cursor=pointer]':
+              - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+              - text: Read the case study →
+          - article [ref=f27e140]:
+            - paragraph [ref=f27e141]: CARE in the field · Build
+            - heading [level=3] [ref=f27e142]:
+              - link "Stock Market Simulator" [ref=f27e143] [cursor=pointer]:
+                - /url: ./projects/stock-market-simulator/
+            - paragraph [ref=f27e144]: "A real-time market data simulator built for architects and leaders. Clean layered design, latency under 100 milliseconds, deliberate choices: Redis Streams, SSE, quantitative price models, …"
+            - 'link "Open the build: Stock Market Simulator" [ref=f27e145] [cursor=pointer]':
+              - /url: ./projects/stock-market-simulator/
+              - text: Open the build →
+          - article [ref=f27e146]:
+            - paragraph [ref=f27e147]: CARE in the field · Build
+            - heading [level=3] [ref=f27e148]:
+              - link "The Idea Factory Blueprint" [ref=f27e149] [cursor=pointer]:
+                - /url: ./projects/idea-factory/
+            - paragraph [ref=f27e150]: How do you turn stray ideas into a decision pipeline? The Idea Factory layers method, governance, and value math into one loop. Here is the blueprint, and where the code lives.
+            - 'link "Open the build: The Idea Factory Blueprint: Method, Governance, Value, and Where to Find the Code" [ref=f27e151] [cursor=pointer]':
+              - /url: ./projects/idea-factory/
+              - text: Open the build →
+          - generic [ref=f27e152]:
+            - paragraph [ref=f27e153]: "That is CARE: a repeatable path from an unclear brief to a measured result."
+            - generic [ref=f27e154]:
+              - link "See the case studies" [ref=f27e155] [cursor=pointer]:
+                - /url: ./work/?kind=case-study
+              - link "Browse all work" [ref=f27e156] [cursor=pointer]:
+                - /url: ./work/
+      - generic [ref=f27e157]:
+        - heading "Latest work" [level=2] [ref=f27e158]
+        - generic [ref=f27e159]:
+          - article [ref=f27e160]:
+            - generic [ref=f27e161]:
+              - generic [ref=f27e162]:
+                - generic [ref=f27e163]: Point of view
+                - time [ref=f27e164]: Sep 27, 2026
+              - heading [level=3] [ref=f27e165]:
+                - link "The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f27e166] [cursor=pointer]:
+                  - /url: ./blog/2026/09/agentic-build-deterministic-run/
+              - paragraph [ref=f27e167]: I needed a system that runs at 5:30 every morning with nobody watching. The fashionable answer was an autonomous agent. I built a scripted pipeline …
+              - 'link "Read the argument: The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f27e169] [cursor=pointer]':
+                - /url: ./blog/2026/09/agentic-build-deterministic-run/
+                - text: Read the argument →
+          - article [ref=f27e170]:
+            - generic [ref=f27e171]:
+              - generic [ref=f27e172]:
+                - generic [ref=f27e173]: Case study
+                - time [ref=f27e174]: Sep 6, 2026
+              - heading [level=3] [ref=f27e175]:
+                - 'link "The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f27e176] [cursor=pointer]':
+                  - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+              - paragraph [ref=f27e177]: A zone-redundant deployment silently doubled every message an integration platform processed. An anonymized walkthrough of how the CARE Architecture …
+              - 'link "Read the case study: The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f27e179] [cursor=pointer]':
+                - /url: ./blog/2026/09/singleton-consumer-care-case-study/
+                - text: Read the case study →
+          - article [ref=f27e180]:
+            - generic [ref=f27e181]:
+              - generic [ref=f27e182]:
+                - generic [ref=f27e183]: Case study
+                - time [ref=f27e184]: Sep 6, 2026
+              - heading [level=3] [ref=f27e185]:
+                - 'link "Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f27e186] [cursor=pointer]':
+                  - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+              - paragraph [ref=f27e187]: A healthcare platform with zero tolerance for downtime, still serving production. Here is how the CARE method, that is Clarity, Alignment, Reality, …
+              - 'link "Read the case study: Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f27e189] [cursor=pointer]':
+                - /url: ./blog/2026/09/healthcare-modernization-care-case-study/
+                - text: Read the case study →
+        - link "Browse all work →" [ref=f27e191] [cursor=pointer]:
+          - /url: http://localhost:50944/work/
+  - contentinfo [ref=f27e192]:
+    - generic [ref=f27e193]:
+      - generic [ref=f27e194]:
+        - link "GitHub" [ref=f27e195] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - link "LinkedIn" [ref=f27e199] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f27e203] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - generic [ref=f27e206]: YouTube
+      - link "Email" [ref=f27e208] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+      - generic [ref=f27e213]: Designed for clarity · Maintained with care
+      - generic [ref=f27e214]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Australian Rail Industry
+        - generic: 0:13 / 0:13
+      - generic:
+        - button "Rewind 15 seconds"
+        - button "Play or Pause"
+        - button "Forward 15 seconds"
+        - button "Change playback speed": 1×
+        - button "Close player"
+    - slider "Audio seek bar"
+  - navigation [ref=f27e215]:
+    - link "Home" [ref=f27e216] [cursor=pointer]:
+      - /url: http://localhost:50944/
+    - link "Work" [ref=f27e220] [cursor=pointer]:
+      - /url: http://localhost:50944/work/
+    - button "Listen" [ref=f27e225] [cursor=pointer]
+    - link "Share on LinkedIn" [ref=f27e228] [cursor=pointer]:
+      - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2F
+    - link "About" [ref=f27e233] [cursor=pointer]:
+      - /url: http://localhost:50944/about/
+  - button "Hide bottom navigation" [expanded] [ref=f27e237] [cursor=pointer]
+  - button "Scroll to Top"
