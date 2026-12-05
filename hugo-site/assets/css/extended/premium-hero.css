@@ -61,6 +61,15 @@
     padding-right: max(1.25rem, var(--home-padding-mobile), env(safe-area-inset-right, 0));
 }
 
+/* Home owns its gutters via .home-container (safe-area aware) — zero main's
+   padding so the two don't stack (was 48px/side mobile, 56px/side desktop). */
+body.page-home main#swup.container {
+    padding-left: 0;
+    padding-right: 0;
+    padding-inline-start: 0;
+    padding-inline-end: 0;
+}
+
 @media screen and (min-width: 768px) {
     .home-container {
         padding-left: max(1.5rem, var(--home-padding-tablet), env(safe-area-inset-left, 0));
