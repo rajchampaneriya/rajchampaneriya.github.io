@@ -910,6 +910,12 @@ pre code.language-json {
    ============================================ */
 
 /* Consistent spacing between blog cards (homepage latest section only) */
+.latest-feed {
+    /* Symmetric with the space above CARE (--space-xl) so the flagship
+       section gets the same breathing room on both sides at every width */
+    margin-top: var(--space-xl);
+}
+
 .latest-feed .feed-grid {
     display: flex;
     flex-direction: column;
@@ -1229,10 +1235,6 @@ pre code.language-json {
         display: none;
     }
 
-    .latest-feed .feed-grid {
-        gap: var(--space-sm);
-    }
-
     .latest-feed .feed-card:nth-child(n+4) {
         display: none;
     }
@@ -1424,10 +1426,6 @@ pre code.language-json {
         padding: var(--space-xl) 0;
         margin-top: var(--space-lg);
     } */
-
-    .latest-feed {
-        margin-top: var(--space-md);
-    }
 
     .latest-feed .section-title {
         margin-top: 0;
