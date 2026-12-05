@@ -18,7 +18,7 @@ enableRobotsTXT = true
 
   # Landing page audio (Listen button on home)
   landingAudioSrc = "/audio/landing.wav"
-  landingAudioTitle = "Raj Champaneriya — Portfolio Overview"
+  landingAudioTitle = "Raj Champaneriya: Portfolio Overview"
   author = "Raj Champaneriya"
   mainSections = ["blog"]
   keywords = ["forward deployed engineer", "FDE", "applied AI", "Fortune 500 transformation", "legacy modernization", "cloud-native architecture", "solution architecture", "event-driven architecture", "system design", "CARE architecture method"]
