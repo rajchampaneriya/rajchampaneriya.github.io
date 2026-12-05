@@ -234,6 +234,10 @@
   --content-padding-tablet: var(--space-md);
   --content-padding-desktop: 1.75rem;
 
+  /* Prose measure — caps body/heading line length on wide screens (~75cpl at 18px);
+     components (tables, callouts, diagrams) stay full column width */
+  --measure: 42rem;
+
   /* Post/Project single — typography per breakpoint */
   --post-title-mobile: clamp(1.5rem, 5vw + 1rem, 2rem);
   --post-title-tablet: clamp(1.75rem, 4vw + 1rem, 2.25rem);

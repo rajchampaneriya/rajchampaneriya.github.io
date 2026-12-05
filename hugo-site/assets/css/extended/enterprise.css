@@ -96,6 +96,18 @@ a:hover{
   animation: fadeInUp var(--animation-in-duration) var(--animation-in-easing);
 }
 
+/* Prose measure — cap line length on wide screens. Direct children only, and
+   text elements only: callouts, tables, diagrams and figures keep the full column. */
+.post-content > p,
+.post-content > h2,
+.post-content > h3,
+.post-content > h4,
+.post-content > ul,
+.post-content > ol,
+.post-content > blockquote {
+  max-width: var(--measure);
+}
+
 /* Blog post title styling */
 .post-header h1 {
   font-size: var(--text-4xl);
