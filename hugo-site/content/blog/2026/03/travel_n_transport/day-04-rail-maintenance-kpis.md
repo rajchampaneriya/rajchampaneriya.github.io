@@ -7,7 +7,7 @@ tags: ["rail-kpis", "performance-metrics", "asset-management", "rail-engineering
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "A childhood memory of counting wagons becomes the key to understanding how entire networks are scored and judged, in fractions of millimetres. Day 4 explores the KPIs that govern a massive industry through the smallest measurements."
+summary: "A childhood memory of counting wagons becomes the key to how entire networks are scored, in fractions of millimetres. Day four explores the KPIs that govern a massive industry through the smallest measurements."
 weight: 4
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day4-audio.wav"

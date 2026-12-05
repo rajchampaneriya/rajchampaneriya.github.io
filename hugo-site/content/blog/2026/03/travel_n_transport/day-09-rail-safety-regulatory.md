@@ -7,7 +7,7 @@ tags: ["rail-safety", "ONRSR", "australian-rail", "safety-culture", "risk-manage
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Everyone knows rail is one of the safest transport modes. It's obvious. It's logical. It's also hiding a regulatory complexity that would stun most executives. Day 9 flips the common assumption about rail safety."
+summary: "Everyone knows rail is one of the safest transport modes. It is obvious, it is logical, and it hides a regulatory complexity that would stun most executives. Day nine flips that assumption."
 weight: 9
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day9-audio.wav"

@@ -5,8 +5,9 @@ draft: false
 slug: "agentic-build-deterministic-run"
 tags: ["architecture", "ai-agents", "adr", "claude", "automation", "decision-making", "llm"]
 categories: ["Point of View"]
-summary: "I needed a system that runs every morning at 05:30 with nobody watching. The fashionable answer was an autonomous agent. I built a scripted pipeline with exactly one model call instead. Here is the decision record, scored across five dimensions, and the rule I now apply to every automation brief."
+summary: "I needed a system that runs at 5:30 every morning with nobody watching. The fashionable answer was an autonomous agent. I built a scripted pipeline with one model call instead. Here is the decision record."
 disclaimer: true
+audio: "/audio/agentic-build-deterministic-run.wav"
 ---
 
 {{< tldr >}}

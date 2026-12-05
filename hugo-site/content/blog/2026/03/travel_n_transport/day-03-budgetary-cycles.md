@@ -7,7 +7,7 @@ tags: ["rail-funding", "infrastructure-budget", "australian-policy", "public-inv
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "A rail bridge lasts 100 years, a government lasts four. Day 3 uncovers the strange budget cycle that decides whether your morning train runs, and why the most important infrastructure investments are the ones no politician can claim credit for."
+summary: "A rail bridge lasts 100 years. A government lasts four. Day three uncovers the budget cycle that decides whether your morning train runs, and why the best infrastructure investments are the ones no politician can claim credit for."
 weight: 3
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day3-audio.wav"

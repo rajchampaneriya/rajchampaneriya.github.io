@@ -7,7 +7,7 @@ tags: ["rail-vocabulary", "rail-engineering", "industry-knowledge", "professiona
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "You've heard 'points failure' on a delay announcement a hundred times, but have you ever noticed what it actually means? Day 5 reveals how eight essential rail terms unlock an entire industry's logic."
+summary: "You have heard points failure on a delay announcement a hundred times. But what does it mean? Day five reveals how eight rail terms unlock an entire industry's logic."
 weight: 5
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day5-audio.wav"

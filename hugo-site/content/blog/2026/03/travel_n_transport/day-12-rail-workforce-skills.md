@@ -7,7 +7,7 @@ tags: ["workforce-development", "skills-gap", "rail-training", "digital-skills",
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Remember when rail was the career your grandfather's generation aspired to? Somewhere between then and now, rail lost its workforce narrative. Day 12 explores the 70,000-worker shortfall threatening Australia's rail future."
+summary: "Rail was the career your grandfather's generation aspired to. Somewhere since, it lost its workforce story. Day twelve explores the 70,000 worker shortfall threatening Australia's rail future."
 weight: 12
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day12-audio.wav"

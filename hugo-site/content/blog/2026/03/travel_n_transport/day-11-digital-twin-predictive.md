@@ -7,7 +7,7 @@ tags: ["digital-twin", "predictive-maintenance", "IoT", "rail-technology", "AI",
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Everyone knows digital twins are a buzzword. But what if, in rail maintenance, they're the most practical technology nobody's arguing about? Day 11 explores how virtual replicas of physical assets are rewriting the economics of rail."
+summary: "Digital twins get called a buzzword. In rail maintenance they are the most practical technology nobody argues about. Day eleven shows how virtual replicas of physical assets rewrite rail economics."
 weight: 11
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day11-audio.wav"

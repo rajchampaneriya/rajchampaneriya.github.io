@@ -7,7 +7,7 @@ tags: ["IBM-maximo", "asset-management", "rail-technology", "digital-transformat
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Everyone knows enterprise software is about efficiency. But what if, in rail, the real value is predicting which asset will fail before the failure happens? Day 10 explores IBM's role in Australian rail."
+summary: "Everyone says enterprise software is about efficiency. But what if, in rail, the real value is predicting which asset fails before the failure happens? Day ten explores IBM's role in Australian rail."
 weight: 10
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day10-audio.wav"

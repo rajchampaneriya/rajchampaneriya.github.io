@@ -5,7 +5,7 @@ draft: false
 slug: "healthcare-modernization-care-case-study"
 tags: ["architecture", "legacy-modernization", "azure", "case-study", "software-engineering"]
 categories: ["Architecture Work"]
-summary: "A business-critical healthcare platform, a legacy estate still serving production, and zero tolerance for downtime. An anonymized walkthrough of how the CARE Architecture Method, through Clarity, Alignment, Reality, and Execution, turned a high-risk migration into a controlled, measured modernization."
+summary: "A healthcare platform with zero tolerance for downtime, still serving production. Here is how the CARE method, that is Clarity, Alignment, Reality, and Execution, turned a high-risk migration into a controlled modernization."
 disclaimer: true
 # Home page scroll story ("CARE in the field"). See the "Scroll story" section in CLAUDE.md.
 story:
@@ -18,6 +18,7 @@ story:
     alignment: "Made the big-bang versus phased trade-off explicit, with shared ownership of migration risk."
     reality: "Validated the migration path with incremental delivery, automation, telemetry and performance evidence."
     execution: "Delivered the cloud-native platform with a controlled, zero-downtime cutover."
+audio: "/audio/healthcare-modernization-care-case-study.wav"
 ---
 
 {{< tldr >}}

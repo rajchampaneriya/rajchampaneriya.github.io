@@ -7,7 +7,7 @@ tags: ["passenger-rail", "urban-mobility", "public-transport", "rail-industry", 
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "The memory of your first solo train ride connects to a system carrying 400+ million passengers a year, and the engineering that makes every one of those journeys unremarkable. Day 7 dives into the economics and paradoxes of passenger rail."
+summary: "The memory of a first solo train ride connects to a system carrying 400 million passengers a year, and the engineering that makes every journey unremarkable. Day seven dives into the economics and paradoxes of passenger rail."
 weight: 7
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day7-audio.wav"

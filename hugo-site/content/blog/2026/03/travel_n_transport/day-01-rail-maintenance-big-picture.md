@@ -7,7 +7,7 @@ tags: ["rail-maintenance", "australian-rail", "infrastructure", "asset-managemen
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Australia's rail network stretches farther than London to New York and back, yet most Australians will never see the teams who maintain it. Day 1 of a 22-day deep dive into the industry that keeps a continent moving."
+summary: "Australia's rail network stretches farther than London to New York and back, yet most Australians never see the teams who maintain it. Day one of a 22-day deep dive into the industry that keeps a continent moving."
 weight: 1
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day1-audio.wav"

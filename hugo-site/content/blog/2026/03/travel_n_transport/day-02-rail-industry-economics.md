@@ -7,7 +7,7 @@ tags: ["rail-economics", "australian-rail", "freight-revenue",  "infrastructure"
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "The childhood sound of a freight train at night turns out to be the sound of a $38.8 billion industry at work. Day 2 explores how the above-rail/below-rail split created a competitive market most rail networks don't have."
+summary: "The childhood sound of a freight train at night turns out to be a 38.8 billion dollar industry at work. Day two explores the above rail, below rail split that created a competitive market most rail networks never got."
 weight: 2
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day2-audio.wav"

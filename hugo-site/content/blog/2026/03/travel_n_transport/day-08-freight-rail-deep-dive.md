@@ -7,7 +7,7 @@ tags: ["freight-rail", "logistics-australia", "supply-chain", "rail-freight", "r
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "You've seen iron ore trains in photos, but have you ever noticed they pull loads heavier than an aircraft carrier? And the most advanced railway on Earth isn't in Japan. It's in an Australian desert most people will never visit."
+summary: "Iron ore trains pull loads heavier than an aircraft carrier, and the most advanced railway on Earth is not in Japan. It is in an Australian desert most people will never visit. Day eight goes there."
 weight: 8
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day8-audio.wav"

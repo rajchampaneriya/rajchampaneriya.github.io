@@ -4,7 +4,8 @@ date: 2026-06-07
 draft: false
 tags: ["GraphDatabases", "RAG", "KnowledgeGraph", "GenAI", "LLM", "AIArchitecture", "Neo4j", "HallucinationReduction", "AICostOptimization", "DataStructures", "AIAgents"]
 categories: ["Technical Concepts"]
-summary: "Before GenAI, graph was a niche skill endorsement. Now it's central to making LLMs accurate, affordable, and trustworthy. Here's how five graph-powered patterns are reshaping the AI stack."
+summary: "Graph used to be a side character in the tech stack. Now it runs the brain of the entire AI operation. Here is how five graph powered patterns make LLMs accurate, affordable, and trustworthy."
+audio: "/audio/graph-data-structures-genai-backbone.wav"
 ---
 
 Remember when Graph was only a LinkedIn skill endorsement?
