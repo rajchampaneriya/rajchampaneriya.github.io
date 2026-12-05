@@ -1,15 +1,15 @@
 ---
 title: "About Me"
 layout: "about"
-description: "Forward Deployed Engineer for high-stakes Fortune 500 transformations — $8M+ modernizations, 99.95% uptime SLAs, and zero-downtime migrations across Healthcare, Insurance, Media & Logistics."
-summary: "Forward Deployed Engineer with 13+ years of experience across Fortune 500 transformations. I embed with enterprise teams to turn ambiguous, high-stakes problems into production systems: de-risking multi-million-dollar modernization initiatives, delivering 99.95% uptime SLAs, and mentoring teams to ship successfully without career-damaging failures. I CARE about Clarity → Alignment → Reality → Execution."
+description: "Forward Deployed Engineer for high-stakes Fortune 500 transformations. $8M+ modernizations, 99.95% uptime SLAs and zero-downtime migrations across Healthcare, Insurance, Media & Logistics."
+summary: "Forward Deployed Engineer with 13+ years of experience across Fortune 500 transformations. I embed with enterprise teams to turn ambiguous, high-stakes problems into production systems. I de-risk multi-million-dollar modernization initiatives, deliver 99.95% uptime SLAs, and mentor teams to ship without career-damaging failures. I CARE about Clarity, Alignment, Reality, Execution."
 audio: "/audio/about-me.wav"
 audioTitle: "About Me"
 ---
 
-## The CARE Architecture Method
+## The CARE architecture method
 
-Every engagement I am deployed into follows the same proven framework:
+I follow the same framework on every engagement:
 
 <div class="process-flow scroll-reveal">
   <div class="process-step process-step--blue">
@@ -39,7 +39,7 @@ Every engagement I am deployed into follows the same proven framework:
 
 [See CARE at work on real engagements →](/#care)
 
-## What I Deliver
+## What I deliver
 
 <div class="capability-tree scroll-reveal">
   <div class="capability-root capability-root--blue">Technical Solutions</div>
@@ -79,7 +79,7 @@ Every engagement I am deployed into follows the same proven framework:
   </div>
 </div>
 
-## Impact at Scale
+## Impact at scale
 
 <div class="impact-grid scroll-reveal">
   <div class="impact-card impact-card--blue">
@@ -110,13 +110,13 @@ Every engagement I am deployed into follows the same proven framework:
 
 Selected outcomes:
 
-- **$8M zero-downtime modernization** — 150K+ line VB6 healthcare system to cloud-native .NET microservices for 500+ daily clinical users
-- **40% infrastructure cost reduction** — Kubernetes containerization saving $90K+ annually
-- **10,000+ monthly AI queries** — Conversational BI platform reducing reporting from 48 hours to near real-time
-- **99.95% uptime SLA** — API platforms handling 50,000+ daily transactions for $5B+ premium processing
-- **85% mentee promotion rate** — 15+ architects and engineers mentored to senior roles within 18 months
+- **$8M zero-downtime modernization.** I replaced a 150K+ line VB6 healthcare system with cloud-native .NET microservices serving 500+ daily clinical users.
+- **40% infrastructure cost reduction.** Kubernetes containerization saves $90K+ annually.
+- **10,000+ monthly AI queries.** A conversational BI platform cut reporting from 48 hours to near real-time.
+- **99.95% uptime SLA.** API platforms handle 50,000+ daily transactions for $5B+ premium processing.
+- **85% mentee promotion rate.** I mentored 15+ architects and engineers into senior roles within 18 months.
 
-## Technical Depth
+## Technical depth
 
 <div class="tech-grid scroll-reveal">
   <div class="tech-category tech-category--blue">
@@ -191,9 +191,9 @@ Selected outcomes:
 
 <div class="about-cta scroll-reveal">
 
-## Let's Discuss Your Architecture
+## Let's discuss your architecture
 
-Whether you're navigating a high-stakes modernization or evaluating cloud strategy for a seven-figure decision — I'm open to strategic conversations.
+Whether you're navigating a high-stakes modernization or weighing a seven-figure AI decision, I'm open to a conversation.
 
 - **LinkedIn**: [linkedin.com/in/rajchampaneriya](https://linkedin.com/in/rajchampaneriya)
 - **Email**: [champaneriyaraj@gmail.com](mailto:champaneriyaraj@gmail.com)
@@ -204,6 +204,6 @@ Whether you're navigating a high-stakes modernization or evaluating cloud strate
 
 <aside class="about-disclaimer">
 
-*I work at IBM Consulting. All views, opinions, and content on this site are entirely my own and do not represent IBM, its clients, or its affiliates.*
+*I work at IBM Consulting. The views, opinions, and content on this site are my own and do not represent IBM, its clients, or its affiliates.*
 
 </aside>

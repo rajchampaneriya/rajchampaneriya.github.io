@@ -1,23 +1,23 @@
 ---
-title: "Talks & Sessions"
+title: "Talks and Sessions"
 url: "/talks/"
 summary: "Speaking engagements, presentations, and workshops"
 ---
 
-# Talks & Sessions
+# Talks and Sessions
 
 Documentation of speaking engagements, conference talks, meetups, and workshops.
 
-## Event Types
+## Event types
 
-### Conference Talks
+### Conference talks
 Major industry conferences where I've presented or participated.
 
-### Meetups & User Groups
+### Meetups and user groups
 Local community presentations and technical discussions.
 
-### Internal Talks
-Company presentations, lunch & learns, and team training sessions.
+### Internal talks
+Company presentations, lunch-and-learn sessions, and team training sessions.
 
 ### Workshops
 Hands-on workshops and training sessions I've facilitated.

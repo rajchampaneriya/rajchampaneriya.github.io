@@ -10,7 +10,7 @@ disclaimer: true
 ---
 
 {{< tldr >}}
-**The setup:** Every morning at 05:30, a system on my Mac runs while I sleep — with one requirement that outranks all the others: the streak must never break. **The question:** should it be an autonomous agent, or something far less fashionable? **Inside:** a one-page decision record scored across five dimensions, the one dimension where the agent honestly wins, and the rule I now apply to every automation brief. The answer is not what the 2026 default suggests.
+**The setup:** Every morning at 05:30, a system on my Mac runs while I sleep. One requirement outranks all the others: the streak must never break. **The question:** should it be an autonomous agent, or something far less fashionable? **Inside:** a one-page decision record scored across five dimensions, the one dimension where the agent honestly wins, and the rule I now apply to every automation brief. The answer is not what the 2026 default suggests.
 {{< /tldr >}}
 
 In 2026, the default answer to "automate this" is "build an agent." Give a capable model some tools and a goal, and let it work out the steps.
@@ -52,14 +52,14 @@ The same trade-off in text:
 | Reliability | <span class="verdict verdict-strong">Strong</span> | <span class="verdict verdict-weak">Weak</span> | <span class="verdict verdict-winner">A</span> |
 | Cost | <span class="verdict verdict-strong">Strong</span> | <span class="verdict verdict-weak">Weak</span> | <span class="verdict verdict-winner">A</span> |
 | Streak safety | <span class="verdict verdict-strong">Strong</span> | <span class="verdict verdict-weak">Weak</span> | <span class="verdict verdict-winner">A</span> |
-| Security & privacy | <span class="verdict verdict-strong">Strong</span> | <span class="verdict verdict-mixed">Mixed</span> | <span class="verdict verdict-winner">A</span> |
+| Security and privacy | <span class="verdict verdict-strong">Strong</span> | <span class="verdict verdict-mixed">Mixed</span> | <span class="verdict verdict-winner">A</span> |
 | Flexibility | <span class="verdict verdict-mixed">Mixed</span> | <span class="verdict verdict-strong">Strong</span> | <span class="verdict verdict-winner">B</span> |
 
 ## Why each dimension scored the way it did
 
 ### Reliability: the 05:30 problem
 
-Nobody is awake at 05:30 to rescue a run. That changes what reliability means: not "usually works," but "does the same thing every morning."
+Nobody is awake at 05:30 to rescue a run. That changes what reliability means. Reliable does not mean "usually works." It means "does the same thing every morning."
 
 Validating the pipeline on a Mac mini surfaced three real failures. macOS privacy controls blocked the scheduled job from reading its own scripts. QuickTime on macOS 26 saved recordings in an unexpected way. And the Mac mini had no camera at all. Each one became a code fix and, where possible, a test. Now the pipeline handles all three the same way, every morning.
 
@@ -75,9 +75,9 @@ An agent re-reasons the entire routine every morning, often with screenshots, an
 
 The pipeline assumes something will fail and plans for it. If the model is unavailable, it uses the question bank. If an upload fails, the video is queued and retried. If the Mac was asleep at 05:30, a catch-up job builds the session when it wakes. If I still haven't recorded, reminders escalate through the day, and Google Calendar alerts can reach my phone even when the Mac is off.
 
-In the agent design, the model is a single point of failure: if it is down or out of quota, nothing runs, and the day is lost.
+In the agent design, the model is a single point of failure. If it is down or out of quota, nothing runs, and the day is lost.
 
-### Security & privacy: shrink the blast radius
+### Security and privacy: shrink the blast radius
 
 This system touches a camera, OAuth tokens and a YouTube channel. In the pipeline, each credential is used only by a specific, reviewed code path: the YouTube token uploads videos and sets their thumbnails, and the Calendar token creates or deletes the coach's own events. "Private" is hard-coded, not requested in a prompt.
 

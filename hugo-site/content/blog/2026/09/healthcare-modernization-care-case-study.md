@@ -5,9 +5,9 @@ draft: false
 slug: "healthcare-modernization-care-case-study"
 tags: ["architecture", "legacy-modernization", "azure", "case-study", "software-engineering"]
 categories: ["Architecture Work"]
-summary: "A business-critical healthcare platform, a legacy estate still serving production, and zero tolerance for downtime. An anonymized walkthrough of how the CARE Architecture Method — Clarity, Alignment, Reality, Execution — turned a high-risk migration into a controlled, measured modernization."
+summary: "A business-critical healthcare platform, a legacy estate still serving production, and zero tolerance for downtime. An anonymized walkthrough of how the CARE Architecture Method, through Clarity, Alignment, Reality, and Execution, turned a high-risk migration into a controlled, measured modernization."
 disclaimer: true
-# Home page scroll story ("CARE in the field"). See CLAUDE.md → "Scroll story".
+# Home page scroll story ("CARE in the field"). See the "Scroll story" section in CLAUDE.md.
 story:
   order: 1
   title: "The platform that couldn't stop"
@@ -21,12 +21,12 @@ story:
 ---
 
 {{< tldr >}}
-**In this case study:** A major US healthcare provider needed to modernize a business-critical legacy platform while active clinical workflows kept running — no big-bang rewrite, no disruption window. Walk through the four stages of the CARE Architecture Method (Clarity → Alignment → Reality → Execution) applied to a real modernization: 50+ microservices on AKS, roughly 60% faster API responses, 99.95% uptime maintained, and a zero-downtime cutover.
+**In this case study:** A major US healthcare provider needed to modernize a business-critical legacy platform while active clinical workflows kept running, with no big-bang rewrite and no disruption window. Walk through the four stages of the CARE Architecture Method (Clarity, Alignment, Reality, Execution) applied to a real modernization: 50+ microservices on AKS, roughly 60% faster API responses, 99.95% uptime maintained, and a zero-downtime cutover.
 {{< /tldr >}}
 
 Every modernization leader knows the two impossible demands: **modernize aggressively**, and **don't break anything**.
 
-This case study walks through how those demands were reconciled on a real program — anonymized, from a business-critical platform for staffing operations at a major US healthcare provider. It is the first in a series applying the **CARE Architecture Method** — Clarity, Alignment, Reality, Execution — to real architecture decisions.
+This case study walks through how those demands were reconciled on a real program, anonymized, from a business-critical platform for staffing operations at a major US healthcare provider. It is the first in a series applying the **CARE Architecture Method** to real architecture decisions, stage by stage: Clarity, Alignment, Reality, Execution.
 
 <div class="process-flow scroll-reveal">
   <div class="process-step process-step--blue">
@@ -54,15 +54,15 @@ This case study walks through how those demands were reconciled on a real progra
   </div>
 </div>
 
-## The Situation
+## The situation
 
 The program carried two competing goals from day one: modernize aggressively enough to escape legacy constraints, yet protect an active staffing workflow that could not tolerate a disruptive cutover.
 
 My role: end-to-end architecture ownership, staying hands-on through migration, platform engineering, and cutover.
 
-A technology-first framing collapses this problem into "rewrite versus no rewrite" — a debate nobody wins. The real work happened before any technology decision: converting an ambiguous, high-stakes brief into a sequence of reversible architecture decisions.
+A technology-first framing collapses this problem into "rewrite versus no rewrite", a debate nobody wins. The real work happened before any technology decision: converting an ambiguous, high-stakes brief into a sequence of reversible architecture decisions.
 
-## C — Clarity: Frame the Real Problem
+## Clarity: frame the real problem
 
 Clarity started with questions, not diagrams:
 
@@ -76,7 +76,7 @@ The answers moved the architecture away from a single migration event and toward
 
 **The consequence:** "modernize the legacy system" became a sequence of reversible decisions. Each migration step carried a small blast radius, and delivery teams had a practical path to production instead of a leap of faith.
 
-## A — Alignment: Make the Trade-offs Visible
+## Alignment: make the trade-offs visible
 
 Three stakeholder groups, three legitimate fears:
 
@@ -96,9 +96,9 @@ The decisive trade-off:
 | CQRS-oriented service architecture | Different read/write behaviors, independent service evolution | Replicating the legacy transaction model |
 | Observability and deployment automation as architecture | Cutover safety required operational evidence | Bolting on monitoring after launch |
 
-> The key alignment move: making the cost of each option visible. "Faster rewrite" looked attractive until teams compared it against rollback difficulty, operational disruption, and dependency risk. The phased approach traded coexistence complexity for substantially stronger control over production risk.
+> The key alignment move was making the cost of each option visible. "Faster rewrite" looked attractive until teams compared it against rollback difficulty, operational disruption, and dependency risk. The phased approach traded coexistence complexity for substantially stronger control over production risk.
 
-## R — Reality: Validate Before Scaling
+## Reality: validate before scaling
 
 The design carried five assumptions that could only be settled with evidence:
 
@@ -110,9 +110,9 @@ The design carried five assumptions that could only be settled with evidence:
 
 Production readiness was treated as an engineering question, not a final gate. CI/CD and automated tests reduced release variability. OpenTelemetry exposed runtime behavior. Phased migration let teams compare expected against observed behavior before expanding the new platform's scope.
 
-Evidence from incremental delivery supported continued migration instead of forcing a retreat to the legacy model — and search performance work justified a hybrid full-text and semantic approach for healthcare records.
+Evidence from incremental delivery supported continued migration instead of forcing a retreat to the legacy model. Search performance work justified a hybrid full-text and semantic approach for healthcare records.
 
-## E — Execution: Deliver and Measure
+## Execution: deliver and measure
 
 The architecture translated into delivery:
 
@@ -124,21 +124,21 @@ The architecture translated into delivery:
 
 The measured outcomes:
 
-- **~60%** API response improvement
+- **roughly 60%** API response improvement
 - **99.95%** platform uptime
-- **~95%** faster healthcare-record retrieval
+- **roughly 95%** faster healthcare-record retrieval
 - **Zero** cutover downtime
 
-The outcome matters beyond the numbers: the modernization changed both the technology and the team's delivery posture. The platform could now evolve incrementally, while telemetry and automated delivery controls reduced the risk of every subsequent change.
+The outcome matters beyond the numbers. The modernization changed both the technology and the team's delivery posture. The platform could now evolve incrementally, while telemetry and automated delivery controls reduced the risk of every subsequent change.
 
-## The CARE Decision Chain
+## The CARE decision chain
 
-- **Clarity** — Reframed modernization around operational continuity, service seams, and measurable platform outcomes.
-- **Alignment** — Made the big-bang-versus-phased trade-off explicit and created shared ownership of migration risk.
-- **Reality** — Used incremental delivery, automation, telemetry, and performance evidence to validate the migration path.
-- **Execution** — Delivered the cloud-native platform and completed a controlled, zero-downtime cutover.
+- **Clarity:** Reframed modernization around operational continuity, service seams, and measurable platform outcomes.
+- **Alignment:** Made the big-bang-versus-phased trade-off explicit and created shared ownership of migration risk.
+- **Reality:** Used incremental delivery, automation, telemetry, and performance evidence to validate the migration path.
+- **Execution:** Delivered the cloud-native platform and completed a controlled, zero-downtime cutover.
 
-## What Changed Because of the Architecture
+## What changed because of the architecture
 
 The contribution wasn't a target-state diagram. The architecture governed the *path* from legacy to production: define reversible seams, expose trade-offs, instrument the new platform, and expand only after evidence supported the next step.
 

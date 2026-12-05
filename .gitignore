@@ -70,3 +70,6 @@ hugo-site/tests/screenshots/
 
 # Git merge files
 *.orig
+
+# Separate UI experiment, not part of the Hugo site
+raj-ui/
