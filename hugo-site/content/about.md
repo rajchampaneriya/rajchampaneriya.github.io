@@ -2,7 +2,7 @@
 title: "About Me"
 layout: "about"
 description: "Forward Deployed Engineer for high-stakes Fortune 500 transformations. $8M+ modernizations, 99.95% uptime SLAs and zero-downtime migrations across Healthcare, Insurance, Media & Logistics."
-summary: "Forward Deployed Engineer with 13+ years of experience across Fortune 500 transformations. I embed with enterprise teams to turn ambiguous, high-stakes problems into production systems. I de-risk multi-million-dollar modernization initiatives, deliver 99.95% uptime SLAs, and mentor teams to ship without career-damaging failures. I CARE about Clarity, Alignment, Reality, Execution."
+summary: "I embed with enterprise teams to turn ambiguous problems into production systems. Thirteen plus years across Fortune 500 industries, an eight million dollar zero-downtime modernization, 99.95% uptime. I do it with CARE: Clarity, Alignment, Reality, Execution."
 audio: "/audio/about-me.wav"
 audioTitle: "About Me"
 ---
