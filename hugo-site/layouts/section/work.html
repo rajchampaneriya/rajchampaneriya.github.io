@@ -6,6 +6,10 @@
   filtering, search and shareable ?kind= / ?tag= / ?q= URLs.
 */ -}}
 {{ partial "page-data-meta.html" . }}
+{{- $audioTitle := .Params.audioTitle | default .Title -}}
+{{- with .Params.audio }}
+<div id="page-audio-data" data-src="{{ . }}" data-title="{{ $audioTitle }}" hidden aria-hidden="true"></div>
+{{- end }}
 {{- $kinds := partialCached "work/kinds.html" . "kinds" -}}
 {{- $items := partial "work/items.html" . -}}
 <section class="page-header work-hub__header">
