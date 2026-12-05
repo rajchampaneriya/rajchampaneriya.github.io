@@ -1,0 +1,64 @@
+- generic [ref=f16e1]:
+  - banner [ref=f16e2]:
+    - generic [ref=f16e4]:
+      - link "rajc.work" [ref=f16e5] [cursor=pointer]:
+        - /url: http://localhost:50944/
+        - generic [ref=f16e6]: rajc
+        - generic [aria-hidden] [ref=f16e7]: ·
+        - generic [ref=f16e8]: work
+      - button "Switch to light theme" [ref=f16e9] [cursor=pointer]
+      - button "Search" [ref=f16e17] [cursor=pointer]
+  - main [ref=f16e21]:
+    - article [ref=f16e22]:
+      - generic [ref=f16e23]:
+        - generic [ref=f16e24]:
+          - time [ref=f16e25]: Jan 1, 0001
+          - generic [ref=f16e26]: •
+          - generic [ref=f16e27]: 0 min read
+          - generic [ref=f16e28]: •
+          - link "Share on LinkedIn" [ref=f16e29] [cursor=pointer]:
+            - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fsearch%2F
+        - heading "Search" [level=1] [ref=f16e34]
+  - contentinfo [ref=f16e37]:
+    - generic [ref=f16e38]:
+      - generic [ref=f16e39]:
+        - link "GitHub" [ref=f16e40] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - link "LinkedIn" [ref=f16e44] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f16e48] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - generic [ref=f16e51]: YouTube
+      - link "Email" [ref=f16e53] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+      - generic [ref=f16e58]: Designed for clarity · Maintained with care
+      - generic [ref=f16e59]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Australian Rail Industry
+        - generic: 0:13 / 0:13
+      - generic:
+        - button "Rewind 15 seconds"
+        - button "Play or Pause"
+        - button "Forward 15 seconds"
+        - button "Change playback speed": 1×
+        - button "Close player"
+    - slider "Audio seek bar"
+  - navigation [ref=f16e60]:
+    - link "Home" [ref=f16e61] [cursor=pointer]:
+      - /url: http://localhost:50944/
+    - link "Work" [ref=f16e65] [cursor=pointer]:
+      - /url: http://localhost:50944/work/
+    - button "Listen"
+    - link "Share on LinkedIn" [ref=f16e70] [cursor=pointer]:
+      - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fsearch%2F
+    - link "About" [ref=f16e75] [cursor=pointer]:
+      - /url: http://localhost:50944/about/
+  - button "Hide bottom navigation" [expanded] [ref=f16e79] [cursor=pointer]
+  - button "Scroll to Top"
+  - generic [ref=f16e84]:
+    - generic [ref=f16e85]:
+      - searchbox "Search" [active] [ref=f16e90]
+      - button "Close search" [ref=f16e91] [cursor=pointer]
+    - list [ref=f16e95]

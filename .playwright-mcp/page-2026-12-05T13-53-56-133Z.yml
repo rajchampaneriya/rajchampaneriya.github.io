@@ -1,0 +1,196 @@
+- generic [ref=f16e1]:
+  - banner [ref=f16e2]:
+    - generic [ref=f16e4]:
+      - link "rajc.work" [ref=f16e5] [cursor=pointer]:
+        - /url: http://localhost:50944/
+        - generic [ref=f16e6]: rajc
+        - generic [aria-hidden] [ref=f16e7]: ·
+        - generic [ref=f16e8]: work
+      - button "Switch to light theme" [ref=f16e9] [cursor=pointer]
+      - button "Search" [ref=f16e17] [cursor=pointer]
+  - main [ref=f16e21]:
+    - article [ref=f16e22]:
+      - generic [ref=f16e23]:
+        - generic [ref=f16e24]:
+          - time [ref=f16e25]: Jan 1, 0001
+          - generic [ref=f16e26]: •
+          - generic [ref=f16e27]: 0 min read
+          - generic [ref=f16e28]: •
+          - link "Share on LinkedIn" [ref=f16e29] [cursor=pointer]:
+            - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fsearch%2F
+        - heading "Search" [level=1] [ref=f16e34]
+  - contentinfo [ref=f16e37]:
+    - generic [ref=f16e38]:
+      - generic [ref=f16e39]:
+        - link "GitHub" [ref=f16e40] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - link "LinkedIn" [ref=f16e44] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f16e48] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - generic [ref=f16e51]: YouTube
+      - link "Email" [ref=f16e53] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+      - generic [ref=f16e58]: Designed for clarity · Maintained with care
+      - generic [ref=f16e59]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Australian Rail Industry
+        - generic: 0:13 / 0:13
+      - generic:
+        - button "Rewind 15 seconds"
+        - button "Play or Pause"
+        - button "Forward 15 seconds"
+        - button "Change playback speed": 1×
+        - button "Close player"
+    - slider "Audio seek bar"
+  - navigation [ref=f16e60]:
+    - link "Home" [ref=f16e61] [cursor=pointer]:
+      - /url: http://localhost:50944/
+    - link "Work" [ref=f16e65] [cursor=pointer]:
+      - /url: http://localhost:50944/work/
+    - button "Listen"
+    - link "Share on LinkedIn" [ref=f16e70] [cursor=pointer]:
+      - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fsearch%2F
+    - link "About" [ref=f16e75] [cursor=pointer]:
+      - /url: http://localhost:50944/about/
+  - button "Hide bottom navigation" [expanded] [ref=f16e79] [cursor=pointer]
+  - button "Scroll to Top"
+  - generic [ref=f16e84]:
+    - generic [ref=f16e85]:
+      - searchbox "Search" [active] [ref=f16e90]: care
+      - button "Close search" [ref=f16e91] [cursor=pointer]
+    - list [ref=f16e95]:
+      - listitem [ref=f16e96]:
+        - link [ref=f16e97] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/09/singleton-consumer-care-case-study/?highlight=care
+          - banner [ref=f16e98]:
+            - text: "The Night Redundancy Broke Correctness: A"
+            - mark [ref=f16e99]: CARE
+            - text: Case Study
+          - paragraph [ref=f16e100]:
+            - text: …began processing duplicates. Silent, compounding,
+            - mark [ref=f16e101]: care
+            - text: er-damaging. Walk through the four stages of the
+            - mark [ref=f16e102]: CARE
+            - text: Architecture Method (Clarity, Alignment, Reality, Execution) as applied …
+      - listitem [ref=f16e103]:
+        - link [ref=f16e104] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/09/healthcare-modernization-care-case-study/?highlight=care
+          - banner [ref=f16e105]:
+            - text: "Modernizing the Platform That Couldn't Stop: A"
+            - mark [ref=f16e106]: CARE
+            - text: Case Study
+          - paragraph [ref=f16e107]:
+            - text: "In this case study: A major US health"
+            - mark [ref=f16e108]: care
+            - text: provider needed to modernize a business-critical legacy platform while active clinical workflows kept running, with no big-bang rewrite a…
+      - listitem [ref=f16e109]:
+        - link [ref=f16e110] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/03/travel_n_transport/day-12-rail-workforce-skills/?highlight=care
+          - banner [ref=f16e111]: "The Workforce That Time Forgot: Rail Skills and Training in Australia"
+          - paragraph [ref=f16e112]:
+            - text: …Australian Rail Series Remember when rail was the
+            - mark [ref=f16e113]: care
+            - text: er your grandfather&rsquo;s generation built a life around? Somewhere between then and now, rail lost its workforce narrative.…
+      - listitem [ref=f16e114]:
+        - link [ref=f16e115] [cursor=pointer]:
+          - /url: http://localhost:50944/about/?highlight=care
+          - banner [ref=f16e116]: About Me
+          - paragraph [ref=f16e117]:
+            - text: The
+            - mark [ref=f16e118]: CARE
+            - text: "architecture method I follow the same framework on every engagement: C Clarity Decompose ambiguity into actionable decisions → A Alignment Map technical direction to busin…"
+      - listitem [ref=f16e119]:
+        - link [ref=f16e120] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/01/splendiferous-ride/?highlight=care
+          - banner [ref=f16e121]: What a Splendiferous Ride!
+          - paragraph [ref=f16e122]:
+            - text: …ns, then platform engineering for frontline health
+            - mark [ref=f16e123]: care
+            - text: and new geographies. With thanks to the many who made the ride splendiferous. Time is a slippery little beast. It wriggles aw…
+      - listitem [ref=f16e124]:
+        - link [ref=f16e125] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/why-linear-thinking-is-quietly-failing-modern-systems/?highlight=care
+          - banner [ref=f16e126]: Why Linear Thinking Is Quietly Failing Modern Systems
+          - paragraph [ref=f16e127]:
+            - text: …. 4. Defined value over fixed specifications They
+            - mark [ref=f16e128]: care
+            - text: less about exact behavior and more about outcomes. If value is delivered, the path matters less than we were taught. 5. Earne…
+      - listitem [ref=f16e129]:
+        - link [ref=f16e130] [cursor=pointer]:
+          - /url: http://localhost:50944/projects/idea-factory/?highlight=care
+          - banner [ref=f16e131]: "The Idea Factory Blueprint: Method, Governance, Value, and Where to Find the Code"
+          - paragraph [ref=f16e132]:
+            - text: …s come with data, not speculation. Security teams
+            - mark [ref=f16e133]: care
+            - text: because it&rsquo;s auditable. Finance teams
+            - mark [ref=f16e134]: care
+            - text: because it&rsquo;s predictable. In our pilot, every AI prompt and response i…
+      - listitem [ref=f16e135]:
+        - link [ref=f16e136] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/03/travel_n_transport/day-14-week2-synthesis/?highlight=care
+          - banner [ref=f16e137]: "The Midpoint Reckoning: Week 2 Synthesis"
+          - paragraph [ref=f16e138]:
+            - text: …ailure means freight delays and revenue loss Both
+            - mark [ref=f16e139]: care
+            - text: about safety equally. Both face skills shortages. Both depend on global component suppliers. But the operational priorities a…
+      - listitem [ref=f16e140]:
+        - link [ref=f16e141] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/03/travel_n_transport/day-06-highspeed-rail-australia/?highlight=care
+          - banner [ref=f16e142]: "The Bullet Train Mirage: High-Speed Rail in Australia"
+          - paragraph [ref=f16e143]:
+            - text: … lost forever. How will HSR create a generational
+            - mark [ref=f16e144]: care
+            - text: er opportunity for current rail professionals? If HSR proceeds, it will require a workforce with capabilities that barely exis…
+      - listitem [ref=f16e145]:
+        - link [ref=f16e146] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/03/travel_n_transport/day-09-rail-safety-regulatory/?highlight=care
+          - banner [ref=f16e147]: "The Safety Paradox: How Regulation Built Rail Safety"
+          - paragraph [ref=f16e148]:
+            - text: …tes, regulatory interactions, and, ultimately, in
+            - mark [ref=f16e149]: care
+            - text: ers. How does Australia&rsquo;s &ldquo;just culture&rdquo; investigation principle create better safety outcomes than punitive…
+      - listitem [ref=f16e150]:
+        - link [ref=f16e151] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/03/travel_n_transport/day-11-digital-twin-predictive/?highlight=care
+          - banner [ref=f16e152]: "The Digital Ghost of Every Rail Asset: Digital Twins and Predictive Maintenance"
+          - paragraph [ref=f16e153]:
+            - text: …rce That Time Forgot · Remember when rail was the
+            - mark [ref=f16e154]: care
+            - text: er your grandfather&rsquo;s generation aspired to? What happened, and why is it suddenly the
+            - mark [ref=f16e155]: care
+            - text: er your generation needs to r…
+      - listitem [ref=f16e156]:
+        - link [ref=f16e157] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/09/agentic-build-deterministic-run/?highlight=care
+          - banner [ref=f16e158]: The Best AI Agent for a 5:30 AM Job Is No Agent at All
+          - paragraph [ref=f16e159]:
+            - text: …and agents that build and maintain that spine. In
+            - mark [ref=f16e160]: CARE
+            - text: terms, Clarity came from naming the one non-negotiable (the streak), and Reality came from validating the design on real hard…
+      - listitem [ref=f16e161]:
+        - link [ref=f16e162] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/03/travel_n_transport/day-01-rail-maintenance-big-picture/?highlight=care
+          - banner [ref=f16e163]: "The Invisible Army: Understanding Australian Rail Maintenance"
+          - paragraph [ref=f16e164]:
+            - text: … there? Not the steel itself; steel doesn&rsquo;t
+            - mark [ref=f16e165]: care
+            - text: about you. The alignment of the rail. The precise gauge between the two running edges, maintained to within millimetres acros…
+      - listitem [ref=f16e166]:
+        - link [ref=f16e167] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/climb-intelligence-hill-with-ai/?highlight=care
+          - banner [ref=f16e168]: Climb Intelligence Hill with AI
+          - paragraph [ref=f16e169]:
+            - text: …because the value flatlines after a point. Nobody
+            - mark [ref=f16e170]: care
+            - text: s if you spend hours choosing better fonts for internal slides that are seen for 6 minutes. This curve shows you your zone of …
+      - listitem [ref=f16e171]:
+        - link [ref=f16e172] [cursor=pointer]:
+          - /url: http://localhost:50944/blog/2026/02/sse-vs-signalr/?highlight=care
+          - banner [ref=f16e173]: "Scaling Real-Time Architectures: Why We Chose SSE Over SignalR"
+          - paragraph [ref=f16e174]:
+            - text: …tory for event-driven patterns that doesn&rsquo;t
+            - mark [ref=f16e175]: care
+            - text: "about your feelings, only throughput. One of its first architectural decisions was: How do we push real-time price updates to…"

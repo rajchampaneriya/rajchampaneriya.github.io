@@ -1,0 +1,330 @@
+- generic [active] [ref=f19e1]:
+  - banner [ref=f19e2]:
+    - generic [ref=f19e4]:
+      - link "rajc.work" [ref=f19e5] [cursor=pointer]:
+        - /url: http://localhost:50944/
+        - generic [ref=f19e6]: rajc
+        - generic [aria-hidden] [ref=f19e7]: ·
+        - generic [ref=f19e8]: work
+      - navigation "Main" [ref=f19e9]:
+        - link "Home" [ref=f19e10] [cursor=pointer]:
+          - /url: http://localhost:50944/
+        - link "Work" [ref=f19e11] [cursor=pointer]:
+          - /url: http://localhost:50944/work/
+        - link "About" [ref=f19e12] [cursor=pointer]:
+          - /url: http://localhost:50944/about/
+        - button "Listen" [ref=f19e14] [cursor=pointer]
+        - link "Share on LinkedIn" [ref=f19e18] [cursor=pointer]:
+          - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fwork%2F
+        - link "GitHub" [ref=f19e23] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f19e26] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+      - button "Switch to light theme" [ref=f19e30] [cursor=pointer]
+      - button "Search" [ref=f19e38] [cursor=pointer]
+  - main [ref=f19e42]:
+    - generic [ref=f19e43]:
+      - heading "Work" [level=1] [ref=f19e44]
+      - generic [ref=f19e45]:
+        - paragraph [ref=f19e46]:
+          - strong [ref=f19e47]: Case studies, builds and writing in one place.
+          - text: Pick what you came for, or search the lot.
+          - emphasis [ref=f19e48]: No theory without practice.
+        - paragraph [ref=f19e49]: Everything here is my personal analysis. Client details are anonymised or omitted, and views do not represent IBM.
+    - generic [ref=f19e50]:
+      - group "Filter by what you came for" [ref=f19e51]:
+        - button "All 20" [pressed] [ref=f19e52] [cursor=pointer]:
+          - text: All
+          - generic [ref=f19e53]: "20"
+        - button "Case studies 6" [ref=f19e54] [cursor=pointer]:
+          - text: Case studies
+          - generic [ref=f19e55]: "6"
+        - button "Builds 3" [ref=f19e56] [cursor=pointer]:
+          - text: Builds
+          - generic [ref=f19e57]: "3"
+        - button "Points of view 7" [ref=f19e58] [cursor=pointer]:
+          - text: Points of view
+          - generic [ref=f19e59]: "7"
+        - button "Deep dives 7" [ref=f19e60] [cursor=pointer]:
+          - text: Deep dives
+          - generic [ref=f19e61]: "7"
+        - button "Industry notes 1" [ref=f19e62] [cursor=pointer]:
+          - text: Industry notes
+          - generic [ref=f19e63]: "1"
+      - paragraph [ref=f19e64]: Everything, newest first. Long series are folded into one card.
+      - generic [ref=f19e66]:
+        - generic [ref=f19e67]: Search within the list
+        - searchbox "Search within the list" [ref=f19e68]
+      - status [ref=f19e69]
+      - generic [ref=f19e70]:
+        - article [ref=f19e71]:
+          - generic [ref=f19e72]:
+            - generic [ref=f19e73]:
+              - generic [ref=f19e74]: Point of view
+              - time [ref=f19e75]: Sep 27, 2026
+            - heading [level=2] [ref=f19e76]:
+              - link "The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f19e77] [cursor=pointer]:
+                - /url: ../blog/2026/09/agentic-build-deterministic-run/
+            - paragraph [ref=f19e78]: I needed a system that runs at 5:30 every morning with nobody watching. The fashionable answer was an autonomous agent. I built a scripted pipeline …
+            - 'link "Read the argument: The Best AI Agent for a 5:30 AM Job Is No Agent at All" [ref=f19e80] [cursor=pointer]':
+              - /url: ../blog/2026/09/agentic-build-deterministic-run/
+              - text: Read the argument →
+        - article [ref=f19e81]:
+          - generic [ref=f19e82]:
+            - generic [ref=f19e83]:
+              - generic [ref=f19e84]: Case study
+              - time [ref=f19e85]: Sep 6, 2026
+            - heading [level=2] [ref=f19e86]:
+              - 'link "The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f19e87] [cursor=pointer]':
+                - /url: ../blog/2026/09/singleton-consumer-care-case-study/
+            - paragraph [ref=f19e88]: A zone-redundant deployment silently doubled every message an integration platform processed. An anonymized walkthrough of how the CARE Architecture …
+            - 'link "Read the case study: The Night Redundancy Broke Correctness: A CARE Case Study" [ref=f19e90] [cursor=pointer]':
+              - /url: ../blog/2026/09/singleton-consumer-care-case-study/
+              - text: Read the case study →
+        - article [ref=f19e91]:
+          - generic [ref=f19e92]:
+            - generic [ref=f19e93]:
+              - generic [ref=f19e94]: Case study
+              - time [ref=f19e95]: Sep 6, 2026
+            - heading [level=2] [ref=f19e96]:
+              - 'link "Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f19e97] [cursor=pointer]':
+                - /url: ../blog/2026/09/healthcare-modernization-care-case-study/
+            - paragraph [ref=f19e98]: A healthcare platform with zero tolerance for downtime, still serving production. Here is how the CARE method, that is Clarity, Alignment, Reality, …
+            - 'link "Read the case study: Modernizing the Platform That Couldn''t Stop: A CARE Case Study" [ref=f19e100] [cursor=pointer]':
+              - /url: ../blog/2026/09/healthcare-modernization-care-case-study/
+              - text: Read the case study →
+        - article [ref=f19e101]:
+          - generic [ref=f19e102]:
+            - generic [ref=f19e103]:
+              - generic [ref=f19e104]: Deep dive
+              - time [ref=f19e105]: Jun 7, 2026
+            - heading [level=2] [ref=f19e106]:
+              - link "Graph Was a Side Character. Now It's the Brain of the Entire AI Operation." [ref=f19e107] [cursor=pointer]:
+                - /url: ../blog/2026/06/graph-data-structures-genai-backbone/
+            - paragraph [ref=f19e108]: Graph used to be a side character in the tech stack. Now it runs the brain of the entire AI operation. Here is how five graph powered patterns make …
+            - 'link "Read the deep dive: Graph Was a Side Character. Now It''s the Brain of the Entire AI Operation." [ref=f19e110] [cursor=pointer]':
+              - /url: ../blog/2026/06/graph-data-structures-genai-backbone/
+              - text: Read the deep dive →
+        - article [ref=f19e111]:
+          - generic [ref=f19e112]:
+            - generic [ref=f19e113]:
+              - generic [ref=f19e114]: Industry notes
+              - time [ref=f19e115]: Mar 15, 2026
+            - heading [level=2] [ref=f19e116]:
+              - 'link "Australian Rail: A 22-Day Industry Deep Dive" [ref=f19e117] [cursor=pointer]':
+                - /url: ../projects/travel-and-transport/
+            - paragraph [ref=f19e118]: "Twenty-two days learning Australian rail from the ground up: the money, the machines, the safety culture, and where it is heading. Each post stands …"
+            - group [ref=f19e119]:
+              - generic "18 articles in this series" [ref=f19e120] [cursor=pointer]
+            - 'link "Read the notes: Australian Rail: A 22-Day Industry Deep Dive" [ref=f19e122] [cursor=pointer]':
+              - /url: ../projects/travel-and-transport/
+              - text: Read the notes →
+        - article [ref=f19e123]:
+          - generic [ref=f19e124]:
+            - generic [ref=f19e125]:
+              - generic [ref=f19e126]: Point of view
+              - time [ref=f19e127]: Feb 28, 2026
+            - heading [level=2] [ref=f19e128]:
+              - link "Are You Ready for India Tech 2.0?" [ref=f19e129] [cursor=pointer]:
+                - /url: ../blog/2026/02/india-tech-2-0/
+            - paragraph [ref=f19e130]: The man-day model is dying. The market for software is not. Here is how to tell the difference, and what to do about it.
+            - 'link "Read the argument: Are You Ready for India Tech 2.0?" [ref=f19e132] [cursor=pointer]':
+              - /url: ../blog/2026/02/india-tech-2-0/
+              - text: Read the argument →
+        - article [ref=f19e133]:
+          - generic [ref=f19e134]:
+            - generic [ref=f19e135]:
+              - generic [ref=f19e136]: Build
+              - time [ref=f19e137]: Feb 24, 2026
+            - heading [level=2] [ref=f19e138]:
+              - 'link "The Idea Factory Blueprint: Method, Governance, Value, and Where to Find the Code" [ref=f19e139] [cursor=pointer]':
+                - /url: ../projects/idea-factory/
+            - paragraph [ref=f19e140]: How do you turn stray ideas into a decision pipeline? The Idea Factory layers method, governance, and value math into one loop. Here is the blueprint, …
+            - 'link "Open the build: The Idea Factory Blueprint: Method, Governance, Value, and Where to Find the Code" [ref=f19e142] [cursor=pointer]':
+              - /url: ../projects/idea-factory/
+              - text: Open the build →
+        - article [ref=f19e143]:
+          - generic [ref=f19e144]:
+            - generic [ref=f19e145]:
+              - generic [ref=f19e146]: Point of view
+              - time [ref=f19e147]: Jan 31, 2026
+            - heading [level=2] [ref=f19e148]:
+              - link "What a Splendiferous Ride!" [ref=f19e149] [cursor=pointer]:
+                - /url: ../blog/2026/01/splendiferous-ride/
+            - paragraph [ref=f19e150]: Time is a slippery beast. One minute you stand still, the next, whoosh, eleven years rocket past. A look back at the ride, the teams, and what comes …
+            - 'link "Read the argument: What a Splendiferous Ride!" [ref=f19e152] [cursor=pointer]':
+              - /url: ../blog/2026/01/splendiferous-ride/
+              - text: Read the argument →
+        - article [ref=f19e153]:
+          - generic [ref=f19e154]:
+            - generic [ref=f19e155]:
+              - generic [ref=f19e156]: Deep dive
+              - time [ref=f19e157]: Jan 30, 2026
+            - heading [level=2] [ref=f19e158]:
+              - 'link "Enterprise Authentication Strategy: Why Passkeys Replace Passwords for Good" [ref=f19e159] [cursor=pointer]':
+                - /url: ../blog/2026/01/passkey-flow/
+            - paragraph [ref=f19e160]: Passwords were a 1960s solution. Passkeys replace them with public-key cryptography that's both more secure and easier to use. Phishing disappears, …
+            - 'link "Read the deep dive: Enterprise Authentication Strategy: Why Passkeys Replace Passwords for Good" [ref=f19e162] [cursor=pointer]':
+              - /url: ../blog/2026/01/passkey-flow/
+              - text: Read the deep dive →
+        - article [ref=f19e163]:
+          - generic [ref=f19e164]:
+            - generic [ref=f19e165]:
+              - generic [ref=f19e166]: Deep dive
+              - time [ref=f19e167]: Jan 29, 2026
+            - heading [level=2] [ref=f19e168]:
+              - 'link "Copilot SDK Deep Dive: Unlocked Future Potential" [ref=f19e169] [cursor=pointer]':
+                - /url: ../blog/2026/01/copilot-sdk-deep-dive-unlocked-future-potential/
+            - paragraph [ref=f19e170]: GitHub Copilot has evolved beyond autocomplete into a programmable agent. The new Copilot SDK lets you embed that agent directly in your own …
+            - 'link "Read the deep dive: Copilot SDK Deep Dive: Unlocked Future Potential" [ref=f19e172] [cursor=pointer]':
+              - /url: ../blog/2026/01/copilot-sdk-deep-dive-unlocked-future-potential/
+              - text: Read the deep dive →
+        - article [ref=f19e173]:
+          - generic [ref=f19e174]:
+            - generic [ref=f19e175]:
+              - generic [ref=f19e176]: Deep dive
+              - time [ref=f19e177]: Jan 28, 2026
+            - heading [level=2] [ref=f19e178]:
+              - 'link "MCP and Agent Skills: The Protocol Layer That Makes AI Actually Useful" [ref=f19e179] [cursor=pointer]':
+                - /url: ../blog/2026/01/mcp-heads-with-agent-skills/
+            - paragraph [ref=f19e180]: The Model Context Protocol gives AI agents a standard way to reach external systems. Agent Skills give them the judgment to use those systems well. …
+            - 'link "Read the deep dive: MCP and Agent Skills: The Protocol Layer That Makes AI Actually Useful" [ref=f19e182] [cursor=pointer]':
+              - /url: ../blog/2026/01/mcp-heads-with-agent-skills/
+              - text: Read the deep dive →
+        - article [ref=f19e183]:
+          - generic [ref=f19e184]:
+            - generic [ref=f19e185]:
+              - generic [ref=f19e186]: Deep dive
+              - time [ref=f19e187]: Jan 27, 2026
+            - heading [level=2] [ref=f19e188]:
+              - 'link "MCP Deep Dive: What the Protocol Actually Does Under the Hood" [ref=f19e189] [cursor=pointer]':
+                - /url: ../blog/2026/01/mcp-deep-dive/
+            - paragraph [ref=f19e190]: MCP is being called the USB standard for AI. Before you adopt it, you should understand what it does at the wire level (transports, capability …
+            - 'link "Read the deep dive: MCP Deep Dive: What the Protocol Actually Does Under the Hood" [ref=f19e192] [cursor=pointer]':
+              - /url: ../blog/2026/01/mcp-deep-dive/
+              - text: Read the deep dive →
+        - article [ref=f19e193]:
+          - generic [ref=f19e194]:
+            - generic [ref=f19e195]:
+              - generic [ref=f19e196]: Deep dive
+              - time [ref=f19e197]: Jan 26, 2026
+            - heading [level=2] [ref=f19e198]:
+              - 'link "Agent Skills: The New Shiny Object You Actually Need" [ref=f19e199] [cursor=pointer]':
+                - /url: ../blog/2026/01/agent-skills-the-new-shiny-object-you-actually-need/
+            - paragraph [ref=f19e200]: Agent Skills are a modular way to extend AI coding assistants like Copilot and Claude Code with scripts, templates, and structured workflows. This …
+            - 'link "Read the deep dive: Agent Skills: The New Shiny Object You Actually Need" [ref=f19e202] [cursor=pointer]':
+              - /url: ../blog/2026/01/agent-skills-the-new-shiny-object-you-actually-need/
+              - text: Read the deep dive →
+        - article [ref=f19e203]:
+          - generic [ref=f19e204]:
+            - generic [ref=f19e205]:
+              - generic [ref=f19e206]: Deep dive
+              - time [ref=f19e207]: Jan 25, 2026
+            - heading [level=2] [ref=f19e208]:
+              - 'link "Inside Copilot Chat: The Architecture That Separates Power Users from Everyone Else" [ref=f19e209] [cursor=pointer]':
+                - /url: ../blog/2026/01/understanding-vscode-copilot-chat-architecture/
+            - paragraph [ref=f19e210]: Most developers use Copilot Chat like a search bar. The power users know where their words land inside the context window, and they build their …
+            - 'link "Read the deep dive: Inside Copilot Chat: The Architecture That Separates Power Users from Everyone Else" [ref=f19e212] [cursor=pointer]':
+              - /url: ../blog/2026/01/understanding-vscode-copilot-chat-architecture/
+              - text: Read the deep dive →
+        - article [ref=f19e213]:
+          - generic [ref=f19e214]:
+            - generic [ref=f19e215]:
+              - generic [ref=f19e216]: Point of view
+              - time [ref=f19e217]: Jan 24, 2026
+            - heading [level=2] [ref=f19e218]:
+              - link "Climb Intelligence Hill with AI" [ref=f19e219] [cursor=pointer]:
+                - /url: ../blog/climb-intelligence-hill-with-ai/
+            - paragraph [ref=f19e220]: Many people now outsource thinking to AI. That is the trap. The real advantage goes to people who use AI to think better, not less. Here is how to …
+            - 'link "Read the argument: Climb Intelligence Hill with AI" [ref=f19e222] [cursor=pointer]':
+              - /url: ../blog/climb-intelligence-hill-with-ai/
+              - text: Read the argument →
+        - article [ref=f19e223]:
+          - generic [ref=f19e224]:
+            - generic [ref=f19e225]:
+              - generic [ref=f19e226]: Build
+              - time [ref=f19e227]: Jan 23, 2026
+            - heading [level=2] [ref=f19e228]:
+              - link "Stock Market Simulator" [ref=f19e229] [cursor=pointer]:
+                - /url: ../projects/stock-market-simulator/
+            - paragraph [ref=f19e230]: "A real-time market data simulator built for architects and leaders. Clean layered design, latency under 100 milliseconds, deliberate choices: Redis …"
+            - group [ref=f19e231]:
+              - generic "4 articles in this series" [ref=f19e232] [cursor=pointer]
+            - 'link "Open the build: Stock Market Simulator" [ref=f19e234] [cursor=pointer]':
+              - /url: ../projects/stock-market-simulator/
+              - text: Open the build →
+        - article [ref=f19e235]:
+          - generic [ref=f19e236]:
+            - generic [ref=f19e237]:
+              - generic [ref=f19e238]: Build
+              - time [ref=f19e239]: Jan 10, 2026
+            - heading [level=2] [ref=f19e240]:
+              - link "Data Lake House Architecture Deep Dive" [ref=f19e241] [cursor=pointer]:
+                - /url: ../projects/data-lake-house/
+            - paragraph [ref=f19e242]: A worked example that teaches Data Lake House architecture using Unit Catalog and Apache Iceberg
+            - 'link "Open the build: Data Lake House Architecture Deep Dive" [ref=f19e244] [cursor=pointer]':
+              - /url: ../projects/data-lake-house/
+              - text: Open the build →
+        - article [ref=f19e245]:
+          - generic [ref=f19e246]:
+            - generic [ref=f19e247]:
+              - generic [ref=f19e248]: Point of view
+              - time [ref=f19e249]: Dec 4, 2025
+            - heading [level=2] [ref=f19e250]:
+              - link "Why Linear Thinking Is Quietly Failing Modern Systems" [ref=f19e251] [cursor=pointer]:
+                - /url: ../blog/why-linear-thinking-is-quietly-failing-modern-systems/
+            - paragraph [ref=f19e252]: Most professionals decide as if the world behaves predictably. It does not. The best ones made five quiet shifts from linear to emergent thinking. …
+            - 'link "Read the argument: Why Linear Thinking Is Quietly Failing Modern Systems" [ref=f19e254] [cursor=pointer]':
+              - /url: ../blog/why-linear-thinking-is-quietly-failing-modern-systems/
+              - text: Read the argument →
+        - article [ref=f19e255]:
+          - generic [ref=f19e256]:
+            - generic [ref=f19e257]:
+              - generic [ref=f19e258]: Point of view
+              - time [ref=f19e259]: Nov 28, 2025
+            - heading [level=2] [ref=f19e260]:
+              - link "What to Focus On to Thrive in the AI World" [ref=f19e261] [cursor=pointer]:
+                - /url: ../blog/what-to-focus-on-to-thrive-in-the-ai-world/
+            - paragraph [ref=f19e262]: AI writes most of the code now. So where does your value sit? Not in typing faster. The engineers who thrive stress-test ideas and know the domain …
+            - 'link "Read the argument: What to Focus On to Thrive in the AI World" [ref=f19e264] [cursor=pointer]':
+              - /url: ../blog/what-to-focus-on-to-thrive-in-the-ai-world/
+              - text: Read the argument →
+        - article [ref=f19e265]:
+          - generic [ref=f19e266]:
+            - generic [ref=f19e267]:
+              - generic [ref=f19e268]: Point of view
+              - time [ref=f19e269]: Jan 26, 2025
+            - heading [level=2] [ref=f19e270]:
+              - link "Architectural Thinking in the Age of AI and Automation" [ref=f19e271] [cursor=pointer]:
+                - /url: ../blog/architectural-thinking-in-the-age-of-ai-and-automation/
+            - paragraph [ref=f19e272]: Most architects glue their systems to today's business process. Then the process changes and the system breaks. What survives is architecture built to …
+            - 'link "Read the argument: Architectural Thinking in the Age of AI and Automation" [ref=f19e274] [cursor=pointer]':
+              - /url: ../blog/architectural-thinking-in-the-age-of-ai-and-automation/
+              - text: Read the argument →
+  - contentinfo [ref=f19e275]:
+    - generic [ref=f19e276]:
+      - generic [ref=f19e277]:
+        - link "GitHub" [ref=f19e278] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+        - link "LinkedIn" [ref=f19e282] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+        - 'link "YouTube: Build2Understand" [ref=f19e286] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - generic [ref=f19e289]: YouTube
+      - link "Email" [ref=f19e291] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+      - generic [ref=f19e296]: Designed for clarity · Maintained with care
+      - generic [ref=f19e297]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Australian Rail Industry
+        - generic: 0:13 / 0:13
+      - generic:
+        - button "Rewind 15 seconds"
+        - button "Play or Pause"
+        - button "Forward 15 seconds"
+        - button "Change playback speed": 1×
+        - button "Close player"
+    - slider "Audio seek bar"
+  - button "Scroll to Top"
