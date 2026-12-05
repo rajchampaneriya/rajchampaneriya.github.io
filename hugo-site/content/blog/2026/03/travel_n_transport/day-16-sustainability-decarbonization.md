@@ -7,7 +7,7 @@ tags: ["sustainability", "decarbonization", "modal-shift", "hydrogen", "electrif
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Remember when trains were the dirtiest thing around? Black smoke, coal ash, soot-covered everything. Here's the paradox: even then, rail was the cleanest way to move freight. Day 16 maps the green locomotive paradox."
+summary: "Trains were once the dirtiest thing around, black smoke and coal ash. The paradox is that even then, rail was the cleanest way to move freight. Day sixteen maps the green locomotive paradox."
 weight: 16
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day16-audio.wav"

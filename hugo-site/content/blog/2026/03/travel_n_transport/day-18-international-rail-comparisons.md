@@ -7,7 +7,7 @@ tags: ["international-comparison", "japan-rail", "uk-rail", "indian-railways", "
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "How does Australian rail compare? A familiar question leads to an unexpected discovery: Japan, UK, India, and Germany each excel at something different, and no single model dominates. Day 18 maps the tale of four railways."
+summary: "How does Australian rail compare? Japan, the UK, India, and Germany each excel at something different, and no single model dominates. Day eighteen maps the tale of four railways."
 weight: 18
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day18-audio.wav"

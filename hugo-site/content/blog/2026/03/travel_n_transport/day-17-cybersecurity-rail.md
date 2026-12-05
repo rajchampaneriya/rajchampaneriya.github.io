@@ -7,7 +7,7 @@ tags: ["cybersecurity", "OT-security", "SOCI-Act", "critical-infrastructure", "I
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Everyone knows cybersecurity is important. But what if, in rail, a cyber breach doesn't only steal data, it stops trains, halts freight, and puts passengers at physical risk? Day 17 maps the attack surface you can't afford to ignore."
+summary: "Everyone knows cybersecurity matters. But in rail, a breach does not only steal data, it stops trains and puts passengers at physical risk. Day seventeen maps the attack surface you cannot afford to ignore."
 weight: 17
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day17-audio.wav"

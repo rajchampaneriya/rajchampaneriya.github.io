@@ -7,7 +7,7 @@ tags: ["supply-chain", "procurement", "rail-logistics", "local-content", "spare-
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Everyone knows rail is about trains and tracks. But what if the hidden supply chain, the one connecting German signal relays to Australian outback depots, determines whether the visible network runs at all? Day 13 maps the chain you never see."
+summary: "Rail is about trains and tracks, obviously. But the hidden supply chain, from German signal relays to outback depots, decides whether the visible network runs at all. Day thirteen maps the chain you never see."
 weight: 13
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day13-audio.wav"

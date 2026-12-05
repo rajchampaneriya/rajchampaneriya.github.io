@@ -7,7 +7,7 @@ tags: ["systems-thinking", "synthesis", "rail-integration", "passenger-vs-freigh
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Halfway through. Time to step back and ask: do safety, technology, workforce, and supply chain connect into a system, or are they just topics on a list? Day 14 finds the system that connects the themes."
+summary: "Halfway through the deep dive. Do safety, technology, workforce, and supply chain connect into a system, or are they just topics on a list? Day fourteen finds the system that connects them."
 weight: 14
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day14-audio.wav"

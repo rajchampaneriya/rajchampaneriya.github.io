@@ -7,7 +7,7 @@ tags: ["data-analytics", "AI", "watsonx", "predictive-analytics", "data-maturity
 categories: ["Industry Experience"]
 disclaimer: true
 series: ["Australian Rail Deep Dive"]
-summary: "Everyone knows rail generates data. But what if most operators are sitting on petabytes of insight they've never once analysed, and the data goldmine under the tracks is worth more than the tracks themselves? Day 15 digs in."
+summary: "Rail generates data, everyone knows that. But most operators sit on petabytes of insight they have never analysed, and the goldmine under the tracks may be worth more than the tracks. Day fifteen digs in."
 weight: 15
 ShowToc: true
 audio: "/blog/2026/03/travel_n_transport/assests/day15-audio.wav"

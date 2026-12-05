@@ -6,7 +6,7 @@ slug: "travel-and-transport"
 url: "/projects/travel-and-transport/"
 tags: ["rail", "travel-and-transport", "industry-campaign", "australian-rail", "asset-management", "IBM"]
 categories: ["Industry Reflections"]
-summary: "Twenty-two days learning Australian rail from the ground up: the money, the machines, the safety culture and where it's all heading. Each post stands on its own. Read together, they map an industry that moves 1.4 billion tonnes of freight and more than 800 million passengers a year, mostly without anyone noticing."
+summary: "Twenty-two days learning Australian rail from the ground up: the money, the machines, the safety culture, and where it is heading. Each post stands alone. Together they map an industry that moves 1.4 billion tonnes of freight a year, mostly without anyone noticing."
 weight: 1
 ShowToc: true
 disclaimer: true

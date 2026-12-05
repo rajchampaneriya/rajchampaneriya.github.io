@@ -6,7 +6,7 @@ slug: "idea-factory"
 tags: ["idea-factory", "enterprise-architecture", "governance", "innovation", "dotnet-aspire", "platform-engineering"]
 categories: ["Architecture Strategy"]
 description: "The second part of the Idea Factory series: the layered method, governance that enables rather than blocks, the business case, and the open blueprint, consolidated for a single weekend read."
-summary: "From method to evidence: how the Idea Factory's three layers work, why governance belongs inside the loop, what the innovation math looks like, and where to get the blueprint and code."
+summary: "How do you turn stray ideas into a decision pipeline? The Idea Factory layers method, governance, and value math into one loop. Here is the blueprint, and where the code lives."
 audio: "/projects/idea-factory/audio/idea-factory.wav"
 audioTitle: "Idea Factory Blueprint"
 githubRepo: "https://github.com/rajchampaneriya/insight-weaver"
