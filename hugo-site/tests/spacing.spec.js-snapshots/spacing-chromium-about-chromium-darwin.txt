@@ -19,16 +19,16 @@ div.impact-grid: div.impact-card -> div.impact-card 24
 div.post-content padding-bottom 28
 div.post-content padding-top 28
 div.post-content: div.capability-tree -> h2 96
-div.post-content: div.impact-grid -> p 64
-div.post-content: div.process-flow -> p 64
-div.post-content: div.tech-grid -> div.about-cta 64
-div.post-content: h2 -> div.capability-tree 64
-div.post-content: h2 -> div.impact-grid 64
-div.post-content: h2 -> div.tech-grid 64
-div.post-content: h2 -> p 64
-div.post-content: p -> div.process-flow 64
+div.post-content: div.impact-grid -> p 40
+div.post-content: div.process-flow -> p 40
+div.post-content: div.tech-grid -> div.about-cta 40
+div.post-content: h2 -> div.capability-tree 40
+div.post-content: h2 -> div.impact-grid 40
+div.post-content: h2 -> div.tech-grid 40
+div.post-content: h2 -> p 40
+div.post-content: p -> div.process-flow 40
 div.post-content: p -> h2 96
-div.post-content: p -> ul 64
+div.post-content: p -> ul 40
 div.post-content: ul -> h2 96
 div.post-header__about-text: h1 -> p.post-description 16
 div.process-flow padding-bottom 24

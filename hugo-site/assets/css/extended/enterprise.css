@@ -108,6 +108,17 @@ a:hover{
   max-width: var(--measure);
 }
 
+/* Blog articles at desktop: cap the whole column (header, disclaimer, card,
+   footer) at the measure plus the card's padding, and centre it. Without this
+   the card spans the container while the prose above stops at 42rem, leaving
+   the right half of every article empty. */
+@media screen and (min-width: 1024px) {
+  body.page-article .single-post > * {
+    max-width: calc(var(--measure) + 2 * var(--content-padding-desktop));
+    margin-inline: auto;
+  }
+}
+
 /* Blog post title styling */
 .post-header h1 {
   font-size: var(--text-4xl);

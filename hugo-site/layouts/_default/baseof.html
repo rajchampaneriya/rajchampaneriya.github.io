@@ -70,7 +70,7 @@
     <noscript><style>.scroll-reveal{opacity:1;transform:none}</style></noscript>
 </head>
 
-<body class="app-layout{{ if .IsHome }} page-home{{ end }}{{ if eq .Layout "about" }} page-about{{ end }}{{ if and (eq .Section "projects") (gt (len .Sections) 0) }} page-projects-list{{ end }}{{ if and (eq .Section "projects") (eq (len .Sections) 0) .Parent (eq .Parent.Section "projects") }} page-project-single{{ end }}{{ if eq .Params.slug "idea-factory" }} page-idea-factory{{ end }}{{ if and (eq .Section "projects") (gt (len .Sections) 0) (eq .Params.slug "travel-and-transport") }} page-travel-and-transport{{ end }}">
+<body class="app-layout{{ if .IsHome }} page-home{{ end }}{{ if and (eq .Section "blog") .IsPage }} page-article{{ end }}{{ if eq .Layout "about" }} page-about{{ end }}{{ if and (eq .Section "projects") (gt (len .Sections) 0) }} page-projects-list{{ end }}{{ if and (eq .Section "projects") (eq (len .Sections) 0) .Parent (eq .Parent.Section "projects") }} page-project-single{{ end }}{{ if eq .Params.slug "idea-factory" }} page-idea-factory{{ end }}{{ if and (eq .Section "projects") (gt (len .Sections) 0) (eq .Params.slug "travel-and-transport") }} page-travel-and-transport{{ end }}">
 
     <!-- Header / Top Bar (sticky; scrollspy row when on article/about) -->
     <header class="site-header glass-panel">
