@@ -16,6 +16,12 @@
   min-width: 0;
 }
 
+/* About h1 sits above a description paragraph, not a meta row — opt out of
+   the article h1's tight 8px mobile pairing (enterprise.css). */
+.post-header--about .post-header__about-text h1 {
+  margin-bottom: var(--space-sm);
+}
+
 .post-header--about .post-header__about-photo {
   flex-shrink: 0;
 }
@@ -753,24 +759,4 @@ body.page-about {
 /* 8. Impact grid borders — use neutral, not brand */
 .page-about .impact-grid {
   border-color: var(--color-border);
-}
-
-/* ============================================
-   About Desktop > 1024px — editorial spacing refinements
-   ============================================ */
-
-@media screen and (min-width: 1024px) {
-  .page-about .post-content > * + * {
-    margin-top: var(--space-xl);
-  }
-
-  .page-about .post-content h2 {
-    margin-top: var(--space-2xl);
-    margin-bottom: var(--space-md);
-  }
-
-  .page-about .post-content h3 {
-    margin-top: var(--space-xl);
-    margin-bottom: var(--space-md);
-  }
 }

@@ -194,16 +194,4 @@ Selected outcomes:
 ## Let's discuss your architecture
 
 Whether you're navigating a high-stakes modernization or weighing a seven-figure AI decision, I'm open to a conversation.
-
-- **LinkedIn**: [linkedin.com/in/rajchampaneriya](https://linkedin.com/in/rajchampaneriya)
-- **Email**: [champaneriyaraj@gmail.com](mailto:champaneriyaraj@gmail.com)
-- **YouTube**: [Build2Understand](https://youtube.com/@build2understand), software engineering through practice
-
-
 </div>
-
-<aside class="about-disclaimer">
-
-*I work at IBM Consulting. The views, opinions, and content on this site are my own and do not represent IBM, its clients, or its affiliates.*
-
-</aside>

@@ -32,8 +32,6 @@
     {{ else }}
     <link rel="preload" as="image" href="{{ (.Site.Params.profileMode.imageUrl | default "images/profile.jpg") | absURL }}">
     {{ end }}
-    <!-- Preload hero card background image (reduces contention with LCP) -->
-    <link rel="preload" as="image" href="{{ "images/home-page-banner 1.png" | relURL }}">
     {{ else if eq .Layout "about" }}
     <!-- Preload LCP image (about header photo) on about page only -->
     {{ $profile := resources.Get "images/profile.jpg" }}
@@ -655,9 +653,11 @@
         setTimeout(() => clearInterval(waitId), 5000);
       }
 
-      // Re-render mermaid on theme toggle (colors change)
+      // Mermaid diagrams bake theme colours into their SVG at render time, so
+      // pages with a diagram still need a reload to recolour. Everything else
+      // themes live via app.js setTheme(), so only diagram pages reload here.
       document.getElementById('theme-toggle')?.addEventListener('click', () => {
-        setTimeout(() => location.reload(), 100);
+        if (document.querySelector('.mermaid')) setTimeout(() => location.reload(), 100);
       });
     </script>
 </body>

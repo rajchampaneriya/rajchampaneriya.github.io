@@ -62,10 +62,3 @@
   --card-bg: hsla(var(--hue-brand), 20%, 18%, 0.4);
   --card-border: hsla(var(--hue-brand), 30%, 35%, 0.5);
 }
-
-@media (prefers-color-scheme: dark) {
-  .post-content .sse-event-card {
-    --card-bg: hsla(var(--hue-brand), 20%, 18%, 0.4);
-    --card-border: hsla(var(--hue-brand), 30%, 35%, 0.5);
-  }
-}

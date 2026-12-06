@@ -96,6 +96,29 @@ a:hover{
   animation: fadeInUp var(--animation-in-duration) var(--animation-in-easing);
 }
 
+/* Prose measure — cap line length on wide screens. Direct children only, and
+   text elements only: callouts, tables, diagrams and figures keep the full column. */
+.post-content > p,
+.post-content > h2,
+.post-content > h3,
+.post-content > h4,
+.post-content > ul,
+.post-content > ol,
+.post-content > blockquote {
+  max-width: var(--measure);
+}
+
+/* Blog articles at desktop: cap the whole column (header, disclaimer, card,
+   footer) at the measure plus the card's padding, and centre it. Without this
+   the card spans the container while the prose above stops at 42rem, leaving
+   the right half of every article empty. */
+@media screen and (min-width: 1024px) {
+  body.page-article .single-post > * {
+    max-width: calc(var(--measure) + 2 * var(--content-padding-desktop));
+    margin-inline: auto;
+  }
+}
+
 /* Blog post title styling */
 .post-header h1 {
   font-size: var(--text-4xl);

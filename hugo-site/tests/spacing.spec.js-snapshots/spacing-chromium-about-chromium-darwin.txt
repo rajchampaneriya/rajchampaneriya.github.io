@@ -1,0 +1,48 @@
+article.single-post padding-bottom 24
+article.single-post padding-top 28
+article.single-post: header.post-header -> div.post-content 64
+div.about-cta padding-bottom 24
+div.about-cta padding-top 24
+div.about-cta: h2 -> p 24
+div.capability-branch: div.capability-node -> div.capability-leaves 8
+div.capability-leaves: span.capability-leaf -> span.capability-leaf 4
+div.capability-node padding-bottom 4
+div.capability-root padding-bottom 16
+div.capability-root padding-top 16
+div.capability-tree padding-bottom 24
+div.capability-tree padding-top 24
+div.capability-tree: div.capability-root -> div.capability-branches 24
+div.impact-card: div.impact-card__number -> div.impact-card__label 4
+div.impact-grid padding-bottom 24
+div.impact-grid padding-top 24
+div.impact-grid: div.impact-card -> div.impact-card 24
+div.post-content padding-bottom 28
+div.post-content padding-top 28
+div.post-content: div.capability-tree -> h2 96
+div.post-content: div.impact-grid -> p 40
+div.post-content: div.process-flow -> p 40
+div.post-content: div.tech-grid -> div.about-cta 40
+div.post-content: h2 -> div.capability-tree 40
+div.post-content: h2 -> div.impact-grid 40
+div.post-content: h2 -> div.tech-grid 40
+div.post-content: h2 -> p 40
+div.post-content: p -> div.process-flow 40
+div.post-content: p -> h2 96
+div.post-content: p -> ul 40
+div.post-content: ul -> h2 96
+div.post-header__about-text: h1 -> p.post-description 16
+div.process-flow padding-bottom 24
+div.process-flow padding-top 24
+div.process-step padding-bottom 16
+div.process-step padding-top 16
+div.process-step: div.process-step__number -> div.process-step__title 8
+div.process-step: div.process-step__title -> div.process-step__desc 4
+div.tech-category: div.tech-category__title -> div.tech-category__pills 8
+div.tech-category__pills: span.tech-pill -> span.tech-pill 4
+div.tech-grid padding-bottom 24
+div.tech-grid padding-top 24
+div.tech-grid: div.tech-category -> div.tech-category 24
+h2 padding-bottom 8
+span.tech-pill padding-bottom 4
+span.tech-pill padding-top 4
+ul: li -> li 8

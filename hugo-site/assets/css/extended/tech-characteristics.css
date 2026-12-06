@@ -93,10 +93,3 @@
   --tech-bg: hsla(var(--hue-brand), 25%, 18%, 0.35);
   --tech-border: hsla(var(--hue-brand), 35%, 40%, 0.4);
 }
-
-@media (prefers-color-scheme: dark) {
-  .post-content .tech-characteristics {
-    --tech-bg: hsla(var(--hue-brand), 25%, 18%, 0.35);
-    --tech-border: hsla(var(--hue-brand), 35%, 40%, 0.4);
-  }
-}

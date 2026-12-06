@@ -126,16 +126,3 @@
   --block-border: hsla(var(--cons-hue), 25%, 35%, 0.5);
   --block-accent: hsl(var(--cons-hue), 50%, 55%);
 }
-
-@media (prefers-color-scheme: dark) {
-  .post-content .pros-cons-block.pros {
-    --block-bg: hsla(var(--pros-hue), 25%, 18%, 0.4);
-    --block-border: hsla(var(--pros-hue), 30%, 35%, 0.5);
-    --block-accent: hsl(var(--pros-hue), 45%, 55%);
-  }
-  .post-content .pros-cons-block.cons {
-    --block-bg: hsla(var(--cons-hue), 20%, 18%, 0.4);
-    --block-border: hsla(var(--cons-hue), 25%, 35%, 0.5);
-    --block-accent: hsl(var(--cons-hue), 50%, 55%);
-  }
-}
