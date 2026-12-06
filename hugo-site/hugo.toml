@@ -65,7 +65,7 @@ enableRobotsTXT = true
   # Premium positioning (no employer/vendor branding — personal views only)
   [params.premium]
     headline = "Forward Deployed Engineer"
-    tagline = "Embedded with enterprise teams, from ambiguous brief to production"
+    tagline = "Ideas to Impact"
     experience = "13+ years across 4 Fortune 500 industries"
     methodology = "The CARE Architecture Method"
     methodologyParts = ["Clarity", "Alignment", "Reality", "Execution"]
