@@ -1,0 +1,72 @@
+[
+ {
+  "px": 190,
+  "from": "P.post-description \"I embed with enterprise t\"",
+  "to": "H2. \"The CARE architecture met\""
+ },
+ {
+  "px": 64,
+  "from": "H2. \"The CARE architecture met\"",
+  "to": "P. \"I follow the same framewo\""
+ },
+ {
+  "px": 395,
+  "from": "P. \"I follow the same framewo\"",
+  "to": "P. \"See CARE at work on real \""
+ },
+ {
+  "px": 96,
+  "from": "P. \"See CARE at work on real \"",
+  "to": "H2. \"What I deliver\""
+ },
+ {
+  "px": 490,
+  "from": "H2. \"What I deliver\"",
+  "to": "H2. \"Impact at scale\""
+ },
+ {
+  "px": 332,
+  "from": "H2. \"Impact at scale\"",
+  "to": "P. \"Selected outcomes:\""
+ },
+ {
+  "px": 64,
+  "from": "P. \"Selected outcomes:\"",
+  "to": "LI. \"$8M zero-downtime moderni\""
+ },
+ {
+  "px": 8,
+  "from": "LI. \"$8M zero-downtime moderni\"",
+  "to": "LI. \"40% infrastructure cost r\""
+ },
+ {
+  "px": 8,
+  "from": "LI. \"40% infrastructure cost r\"",
+  "to": "LI. \"10,000+ monthly AI querie\""
+ },
+ {
+  "px": 8,
+  "from": "LI. \"10,000+ monthly AI querie\"",
+  "to": "LI. \"99.95% uptime SLA. API pl\""
+ },
+ {
+  "px": 8,
+  "from": "LI. \"99.95% uptime SLA. API pl\"",
+  "to": "LI. \"85% mentee promotion rate\""
+ },
+ {
+  "px": 96,
+  "from": "LI. \"85% mentee promotion rate\"",
+  "to": "H2. \"Technical depth\""
+ },
+ {
+  "px": 889,
+  "from": "H2. \"Technical depth\"",
+  "to": "H2. \"Let’s discuss your archit\""
+ },
+ {
+  "px": 24,
+  "from": "H2. \"Let’s discuss your archit\"",
+  "to": "P. \"Whether you’re navigating\""
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "px": 16,
+  "from": "H1. \"Work\"",
+  "to": "P. \"Case studies, builds and \""
+ },
+ {
+  "px": 8,
+  "from": "P. \"Case studies, builds and \"",
+  "to": "P. \"Everything here is my per\""
+ },
+ {
+  "px": 24,
+  "from": "P. \"Everything here is my per\"",
+  "to": "BUTTON.work-chip \"All 14\""
+ },
+ {
+  "px": 16,
+  "from": "BUTTON.work-chip \"All 14\"",
+  "to": "P.work-filter__blurb \"Everything, newest first.\""
+ },
+ {
+  "px": 68,
+  "from": "P.work-filter__blurb \"Everything, newest first.\"",
+  "to": "P.work-status \"\""
+ },
+ {
+  "px": 109,
+  "from": "P.work-status \"\"",
+  "to": "H2.work-card__title \"The Best AI Agent for a 5\""
+ },
+ {
+  "px": 182,
+  "from": "P. \"I needed a system that ru\"",
+  "to": "H2.work-card__title \"Australian Rail: A 22-Day\""
+ },
+ {
+  "px": 183,
+  "from": "P. \"How do you turn stray ide\"",
+  "to": "H2.work-card__title \"What a Splendiferous Ride\""
+ },
+ {
+  "px": 182,
+  "from": "P. \"Most developers use Copil\"",
+  "to": "H2.work-card__title \"Climb Intelligence Hill w\""
+ },
+ {
+  "px": 187,
+  "from": "P. \"Most professionals decide\"",
+  "to": "H2.work-card__title \"What to Focus On to Thriv\""
+ },
+ {
+  "px": 16,
+  "from": "H2.work-card__title \"What to Focus On to Thriv\"",
+  "to": "P. \"AI writes most of the cod\""
+ }
+]

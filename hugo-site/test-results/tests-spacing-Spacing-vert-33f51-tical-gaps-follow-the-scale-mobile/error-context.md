@@ -1,0 +1,235 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "rajc.work" [ref=e5] [cursor=pointer]:
+          - /url: https://next.rajc.work/
+          - generic [ref=e6]: rajc
+          - generic [ref=e7]: ·
+          - generic [ref=e8]: work
+        - button "Switch to dark theme" [ref=e9] [cursor=pointer]:
+          - img [ref=e11]
+        - button "Search" [ref=e13] [cursor=pointer]:
+          - img [ref=e14]
+      - navigation "Article contents" [ref=e17]:
+        - 'button "Current: The CARE architecture method. Tap to open table of contents." [ref=e19] [cursor=pointer]':
+          - generic [ref=e20]: The CARE architecture method
+          - img [ref=e21]
+  - main [ref=e23]:
+    - article [ref=e24]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - heading "About Me" [level=1] [ref=e28]
+          - paragraph [ref=e29]: "I embed with enterprise teams to turn ambiguous problems into production systems. Thirteen plus years across Fortune 500 industries, an eight million dollar zero-downtime modernization, 99.95% uptime. I do it with CARE: Clarity, Alignment, Reality, Execution."
+        - img "Raj Champaneriya" [ref=e32]
+      - generic [ref=e33]:
+        - heading "The CARE architecture method" [level=2] [ref=e34]
+        - paragraph [ref=e35]: "I follow the same framework on every engagement:"
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]: C
+            - generic [ref=e39]: Clarity
+            - generic [ref=e40]: Decompose ambiguity into actionable decisions
+          - generic [ref=e41]:
+            - generic [ref=e42]: A
+            - generic [ref=e43]: Alignment
+            - generic [ref=e44]: Map technical direction to business outcomes
+          - generic [ref=e45]:
+            - generic [ref=e46]: R
+            - generic [ref=e47]: Reality
+            - generic [ref=e48]: Validate with prototypes & structured frameworks
+          - generic [ref=e49]:
+            - generic [ref=e50]: E
+            - generic [ref=e51]: Execution
+            - generic [ref=e52]: Zero critical defects, on-time delivery
+        - paragraph [ref=e53]:
+          - link "See CARE at work on real engagements →" [ref=e54] [cursor=pointer]:
+            - /url: ../#care
+        - heading "What I deliver" [level=2] [ref=e55]
+        - generic [ref=e56]:
+          - generic [ref=e57]: Technical Solutions
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - generic [ref=e60]: Legacy Modernization
+              - generic [ref=e61]:
+                - generic [ref=e62]: Strangler-Fig Pattern
+                - generic [ref=e63]: Zero-Downtime Migration
+                - generic [ref=e64]: Domain-Driven Design
+            - generic [ref=e65]:
+              - generic [ref=e66]: Cloud-Native Platforms
+              - generic [ref=e67]:
+                - generic [ref=e68]: Azure & AWS
+                - generic [ref=e69]: Kubernetes & Containers
+                - generic [ref=e70]: CI/CD & IaC
+            - generic [ref=e71]:
+              - generic [ref=e72]: Applied AI Systems
+              - generic [ref=e73]:
+                - generic [ref=e74]: RAG Pipelines
+                - generic [ref=e75]: Conversational BI
+                - generic [ref=e76]: Knowledge Graphs
+            - generic [ref=e77]:
+              - generic [ref=e78]: Delivery Excellence
+              - generic [ref=e79]:
+                - generic [ref=e80]: ADRs & HLDs
+                - generic [ref=e81]: Cross-Functional Teams
+                - generic [ref=e82]: Dev Productivity
+        - heading "Impact at scale" [level=2] [ref=e83]
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: $8M+
+            - generic [ref=e87]: Zero-Downtime Modernization
+          - generic [ref=e88]:
+            - generic [ref=e89]: 40%
+            - generic [ref=e90]: Cost Reduction
+          - generic [ref=e91]:
+            - generic [ref=e92]: 10K+
+            - generic [ref=e93]: AI Queries / Month
+          - generic [ref=e94]:
+            - generic [ref=e95]: 99.95%
+            - generic [ref=e96]: Uptime SLA
+          - generic [ref=e97]:
+            - generic [ref=e98]: 87%
+            - generic [ref=e99]: Faster API Response
+          - generic [ref=e100]:
+            - generic [ref=e101]: 85%
+            - generic [ref=e102]: Mentee Promotions
+        - paragraph [ref=e103]: "Selected outcomes:"
+        - list [ref=e104]:
+          - listitem [ref=e105]:
+            - strong [ref=e106]: $8M zero-downtime modernization.
+            - text: I replaced a 150K+ line VB6 healthcare system with cloud-native .NET microservices serving 500+ daily clinical users.
+          - listitem [ref=e107]:
+            - strong [ref=e108]: 40% infrastructure cost reduction.
+            - text: Kubernetes containerization saves $90K+ annually.
+          - listitem [ref=e109]:
+            - strong [ref=e110]: 10,000+ monthly AI queries.
+            - text: A conversational BI platform cut reporting from 48 hours to near real-time.
+          - listitem [ref=e111]:
+            - strong [ref=e112]: 99.95% uptime SLA.
+            - text: API platforms handle 50,000+ daily transactions for $5B+ premium processing.
+          - listitem [ref=e113]:
+            - strong [ref=e114]: 85% mentee promotion rate.
+            - text: I mentored 15+ architects and engineers into senior roles within 18 months.
+        - heading "Technical depth" [level=2] [ref=e115]
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118]: Cloud & Platform
+            - generic [ref=e119]:
+              - generic [ref=e120]: Azure
+              - generic [ref=e121]: AWS
+              - generic [ref=e122]: Azure Kubernetes Service (AKS)
+              - generic [ref=e123]: Docker
+              - generic [ref=e124]: Terraform
+              - generic [ref=e125]: Azure DevOps
+              - generic [ref=e126]: GitHub Actions
+              - generic [ref=e127]: OpenTelemetry
+              - generic [ref=e128]: CI/CD
+              - generic [ref=e129]: Azure Service Bus
+              - generic [ref=e130]: Azure API Management
+              - generic [ref=e131]: Blue-Green Deployments
+          - generic [ref=e132]:
+            - generic [ref=e133]: Architecture
+            - generic [ref=e134]:
+              - generic [ref=e135]: Microservices
+              - generic [ref=e136]: DDD
+              - generic [ref=e137]: Event-Driven
+              - generic [ref=e138]: CQRS
+              - generic [ref=e139]: Event Sourcing
+              - generic [ref=e140]: Clean Architecture
+              - generic [ref=e141]: API Design (REST, GraphQL, gRPC)
+              - generic [ref=e142]: Strangler Fig Pattern
+          - generic [ref=e143]:
+            - generic [ref=e144]: AI & Data
+            - generic [ref=e145]:
+              - generic [ref=e146]: Azure OpenAI
+              - generic [ref=e147]: Semantic Kernel
+              - generic [ref=e148]: RAG Pipelines
+              - generic [ref=e149]: LangGraph
+              - generic [ref=e150]: Azure AI Search
+              - generic [ref=e151]: Knowledge Graphs
+              - generic [ref=e152]: Azure Cognitive Services
+              - generic [ref=e153]: Databricks
+              - generic [ref=e154]: T5 Transformers
+          - generic [ref=e155]:
+            - generic [ref=e156]: Languages & Frameworks
+            - generic [ref=e157]:
+              - generic [ref=e158]: .NET/C#
+              - generic [ref=e159]: Python
+              - generic [ref=e160]: TypeScript
+              - generic [ref=e161]: React
+              - generic [ref=e162]: Java
+              - generic [ref=e163]: Spring Boot
+          - generic [ref=e164]:
+            - generic [ref=e165]: Databases & Data
+            - generic [ref=e166]:
+              - generic [ref=e167]: PostgreSQL
+              - generic [ref=e168]: Azure SQL
+              - generic [ref=e169]: SQL Server
+              - generic [ref=e170]: Cosmos DB
+              - generic [ref=e171]: MongoDB
+              - generic [ref=e172]: Oracle
+              - generic [ref=e173]: Azure Data Factory
+              - generic [ref=e174]: Polyglot Persistence
+        - generic [ref=e175]:
+          - heading "Let’s discuss your architecture" [level=2] [ref=e176]
+          - paragraph [ref=e177]: Whether you’re navigating a high-stakes modernization or weighing a seven-figure AI decision, I’m open to a conversation.
+  - contentinfo [ref=e178]:
+    - generic [ref=e179]:
+      - generic [ref=e180]:
+        - link "GitHub" [ref=e181] [cursor=pointer]:
+          - /url: https://github.com/rajchampaneriya
+          - img [ref=e182]
+          - generic [ref=e184]: GitHub
+        - link "LinkedIn" [ref=e185] [cursor=pointer]:
+          - /url: https://linkedin.com/in/rajchampaneriya
+          - img [ref=e186]
+          - generic [ref=e188]: LinkedIn
+        - 'link "YouTube: Build2Understand" [ref=e189] [cursor=pointer]':
+          - /url: https://youtube.com/@build2understand
+          - img [ref=e190]
+          - generic [ref=e192]: YouTube
+      - link "Email" [ref=e194] [cursor=pointer]:
+        - /url: mailto:champaneriyaraj@gmail.com
+        - img [ref=e195]
+        - generic [ref=e198]: Email
+      - generic [ref=e199]: Designed for clarity · Maintained with care
+      - generic [ref=e200]: Views expressed are my own and do not represent IBM or its clients.
+  - generic:
+    - generic:
+      - generic:
+        - generic: Now Playing...
+        - generic: 0:00 / 0:00
+      - generic:
+        - button "Rewind 15 seconds":
+          - img
+        - button "Play or Pause":
+          - img
+        - button "Forward 15 seconds":
+          - img
+        - button "Change playback speed": 1×
+        - button "Close player":
+          - img
+    - slider "Audio seek bar"
+  - navigation [ref=e201]:
+    - link "Home" [ref=e202] [cursor=pointer]:
+      - /url: https://next.rajc.work/
+      - img [ref=e203]
+    - link "Work" [ref=e206] [cursor=pointer]:
+      - /url: https://next.rajc.work/work/
+      - img [ref=e207]
+    - button "Listen" [ref=e211] [cursor=pointer]:
+      - img [ref=e212]
+    - link "Share on LinkedIn" [ref=e215] [cursor=pointer]:
+      - /url: https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A50944%2Fabout%2F
+      - img [ref=e216]
+    - link "About" [ref=e220] [cursor=pointer]:
+      - /url: https://next.rajc.work/about/
+      - img [ref=e221]
+  - button "Hide bottom navigation" [expanded] [ref=e224] [cursor=pointer]:
+    - img [ref=e225]
+  - button "Scroll to Top":
+    - img
+```

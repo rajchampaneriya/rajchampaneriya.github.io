@@ -120,6 +120,7 @@ The CARE section on the home page is a scroll-driven canvas story: copy steps sc
 - Light + dark mode, both premium
 - Proper syntax highlighting (monokai style)
 - Mobile-first responsive
+- **Spacing discipline** (`hugo-site/tests/spacing.spec.js`): after any CSS or layout change, run `npx playwright test spacing`. For each failure, name both elements, the measured px and the CSS rule causing it. Never update snapshots without my approval. Use screenshots only to confirm.
 
 ## Search
 
