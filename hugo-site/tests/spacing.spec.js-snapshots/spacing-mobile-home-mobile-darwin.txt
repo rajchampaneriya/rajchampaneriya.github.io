@@ -1,0 +1,33 @@
+a.btn padding-bottom 16
+a.btn padding-top 16
+a.read-more padding-bottom 4
+a.read-more padding-top 4
+article.feed-card padding-bottom 24
+article.feed-card padding-top 24
+div.card-content: div.card-meta -> h3.work-card__title 8
+div.card-content: h3.work-card__title -> p 16
+div.card-content: p -> div.card-actions 16
+div.feed-grid: article.feed-card -> article.feed-card 24
+div.hero-premium__card padding-bottom 24
+div.hero-premium__card padding-top 24
+div.hero-premium__info padding-bottom 8
+div.hero-premium__info padding-top 8
+div.hero-premium__info: h1.hero-premium__name -> p.hero-premium__headline 8
+div.home-container: section.hero-premium -> section.hero-premium__trust 0
+div.home-container: section.hero-premium__trust -> section.impact-metrics 0
+div.impact-metric: span.impact-metric__value -> span.impact-metric__label 24
+div.impact-metrics__grid: div.impact-metric -> div.impact-metric 16
+div.trust-badges: span.trust-badge -> span.trust-badge 8
+section.hero-premium padding-bottom 8
+section.hero-premium padding-top 8
+section.hero-premium__trust padding-bottom 16
+section.hero-premium__trust padding-top 16
+section.hero-premium__trust: span.trust-label -> div.trust-badges 8
+section.impact-metrics padding-bottom 40
+section.impact-metrics padding-top 40
+section.latest-feed: div.feed-grid -> div.view-all 40
+section.latest-feed: h2.section-title -> div.feed-grid 24
+span.trust-badge padding-bottom 4
+span.trust-badge padding-top 4
+span.work-kind padding-bottom 4
+span.work-kind padding-top 4

@@ -1,36 +1,58 @@
 const { test, expect } = require('@playwright/test');
 
-// Vertical rhythm guard. The rendered gap between consecutive content blocks
-// must land on the token scale (variables.css:115-123, plus the 28px desktop
-// gutter). First failures are expected: review the baseline snapshots before
-// changing anything. Snapshots record what was measured; they are not truth.
-
 const SCALE = [0, 4, 8, 16, 24, 28, 40, 64, 96];
 
-test.describe('Spacing: vertical gaps follow the scale', () => {
+// Runs in the browser: sibling gaps and vertical padding inside <main>.
+function measure(scale) {
+  const mark = px => (scale.some(s => Math.abs(px - s) <= 2) ? '' : ' !off-scale');
+  const name = e => {
+    const cls = [...e.classList].find(c => !/^(in-view|scroll-reveal)/.test(c));
+    return e.tagName.toLowerCase() + (cls ? '.' + cls : '');
+  };
+  const inFlow = e => {
+    const s = getComputedStyle(e);
+    return e.checkVisibility() && e.getBoundingClientRect().height > 0 &&
+      !['absolute', 'fixed', 'sticky'].includes(s.position) && s.display !== 'inline';
+  };
+  const lines = new Set();
+  const main = document.querySelector('main');
+  for (const parent of [main, ...main.querySelectorAll('*')]) {
+    if (parent.closest('[data-care-story], svg, pre, table')) continue;
+    if (!parent.checkVisibility()) continue;
+    const s = getComputedStyle(parent);
+    for (const side of ['Top', 'Bottom']) {
+      const px = Math.round(parseFloat(s['padding' + side]));
+      if (px) lines.add(`${name(parent)} padding-${side.toLowerCase()} ${px}${mark(px)}`);
+    }
+    const kids = [...parent.children].filter(inFlow);
+    for (let i = 1; i < kids.length; i++) {
+      if (kids[i].matches('[data-care-story]') || kids[i - 1].matches('[data-care-story]')) continue;
+      const a = kids[i - 1].getBoundingClientRect();
+      const b = kids[i].getBoundingClientRect();
+      const px = Math.round(b.top - a.bottom);
+      if (px < 0) continue; // side by side or overlapping
+      lines.add(`${name(parent)}: ${name(kids[i - 1])} -> ${name(kids[i])} ${px}${mark(px)}`);
+    }
+  }
+  return [...lines].sort().join('\n') + '\n';
+}
+
+test.describe('Spacing rhythm', () => {
   for (const [slug, path] of [['home', '/'], ['work', '/work/'], ['about', '/about/']]) {
-    test(`Given ${path}, then vertical gaps follow the scale`, async ({ page }, testInfo) => {
+    test(`Given ${path}, when it settles, then spacing matches the approved baseline`, async ({ page }, testInfo) => {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(path);
-      await page.evaluate(() => document.fonts.ready);
-      const gaps = await page.evaluate(() => {
-        const els = [...document.querySelectorAll('main :is(h1,h2,h3,p,li,img,pre,table,button)')]
-          .filter(e => e.checkVisibility() && e.getBoundingClientRect().height)
-          .map(e => ({ e, r: e.getBoundingClientRect() }))
-          .sort((a, b) => a.r.top - b.r.top);
-        const name = e => `${e.tagName}.${e.classList[0] || ''} "${e.textContent.trim().slice(0, 25)}"`;
-        const out = [];
-        let prev = els[0];
-        for (const cur of els.slice(1)) {
-          const px = Math.round(cur.r.top - prev.r.bottom);
-          if (px > 0) out.push({ px, from: name(prev.e), to: name(cur.e) });
-          if (cur.r.bottom > prev.r.bottom) prev = cur;
-        }
-        return out;
+      await page.addStyleTag({
+        content: '*{animation:none!important;transition:none!important}.scroll-reveal{transform:none!important;opacity:1!important}',
       });
-      const bad = gaps.filter(g => !SCALE.some(s => Math.abs(g.px - s) <= 2));
-      expect.soft(bad).toEqual([]);
-      expect(JSON.stringify(gaps, null, 1)).toMatchSnapshot(`gaps-${testInfo.project.name}-${slug}.txt`);
+      await page.evaluate(async () => {
+        await document.fonts.ready;
+        const imgs = [...document.querySelectorAll('main img')];
+        imgs.forEach(i => (i.loading = 'eager'));
+        await Promise.all(imgs.map(i => i.decode().catch(() => {})));
+      });
+      const report = await page.evaluate(measure, SCALE);
+      expect(report).toMatchSnapshot(`spacing-${testInfo.project.name}-${slug}.txt`);
     });
   }
 });

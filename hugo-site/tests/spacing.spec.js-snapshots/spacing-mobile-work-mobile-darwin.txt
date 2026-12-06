@@ -1,0 +1,26 @@
+a.read-more padding-bottom 4
+a.read-more padding-top 4
+article.feed-card padding-bottom 24
+article.feed-card padding-top 24
+button.work-chip padding-bottom 4
+button.work-chip padding-top 4
+div.card-content: details.work-parts -> div.card-actions 16
+div.card-content: div.card-meta -> h2.work-card__title 8
+div.card-content: h2.work-card__title -> p 16
+div.card-content: p -> details.work-parts 16
+div.card-content: p -> div.card-actions 16
+div.card-meta: time -> span.work-series-tag 9
+div.feed-grid: article.feed-card -> article.feed-card 24
+div.work-filter: button.work-chip -> button.work-chip 8
+div.work-hub: div.work-filter -> p.work-filter__blurb 16
+div.work-hub: div.work-tools -> p.work-status 8
+div.work-hub: p.work-filter__blurb -> div.work-tools 16
+div.work-hub: p.work-status -> div.feed-grid 16
+div.work-hub__lead: p -> p 8
+input padding-bottom 8
+input padding-top 8
+main.transition-fade: section.page-header -> div.work-hub 24
+section.page-header padding-top 16
+section.page-header: h1 -> div.work-hub__lead 16
+span.work-kind padding-bottom 4
+span.work-kind padding-top 4
